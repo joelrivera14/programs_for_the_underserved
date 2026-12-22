@@ -1,0 +1,238 @@
+// Page text. English lives in index.html too, so the page reads well before this loads.
+const TEXT = {
+  en: {
+    title: "STEM scholarships for New York students",
+    intro: "Find money for college in science, technology, engineering and math. Open to all, with a focus on Latino students in high school and college.",
+    searchLabel: "Search",
+    levelLabel: "I am in",
+    levelAny: "High school or college",
+    levelHs: "High school (senior)",
+    levelCollege: "College",
+    majorLabel: "Major",
+    majorAll: "All programs",
+    stemOnly: "STEM",
+    anyMajor: "Any major",
+    latinoFilter: "Latino-focused",
+    dacaFilter: "DACA or undocumented options",
+    hs: "High school seniors",
+    college: "College students",
+    award: "Award",
+    deadline: "Deadline",
+    unconfirmed: "Next dates not confirmed",
+    lastCycle: "Last cycle:",
+    due: "due",
+    closed: "Closed now",
+    closedNote: "Check the official page for the next opening.",
+    official: "Go to official page",
+    verified: "Last verified",
+    important: "Before you accept:",
+    count: n => n === 1 ? "1 program" : `${n} programs`,
+    none: "No programs match. Try clearing a filter.",
+    error: "The programs could not load. Refresh the page, or open the site through a web server instead of double-clicking the file.",
+    footer: "Rules and dates can change. Always confirm on the official page before you apply. This site is not affiliated with the programs listed."
+  },
+  es: {
+    title: "Becas STEM para estudiantes de Nueva York",
+    intro: "Encuentra dinero para estudiar ciencias, tecnología, ingeniería y matemáticas. Para todos, con enfoque en estudiantes latinos de high school y universidad.",
+    searchLabel: "Buscar",
+    levelLabel: "Estoy en",
+    levelAny: "High school o universidad",
+    levelHs: "High school (último año)",
+    levelCollege: "Universidad",
+    majorLabel: "Carrera",
+    majorAll: "Todos los programas",
+    stemOnly: "STEM",
+    anyMajor: "Cualquier carrera",
+    latinoFilter: "Enfoque latino",
+    dacaFilter: "Opciones para DACA o indocumentados",
+    hs: "Último año de high school",
+    college: "Universitarios",
+    award: "Monto",
+    deadline: "Fecha límite",
+    unconfirmed: "Próximas fechas sin confirmar",
+    lastCycle: "Último ciclo:",
+    due: "cierre",
+    closed: "Cerrado por ahora",
+    closedNote: "Consulta la página oficial para la próxima apertura.",
+    official: "Ir a la página oficial",
+    verified: "Última verificación",
+    important: "Antes de aceptar:",
+    count: n => n === 1 ? "1 programa" : `${n} programas`,
+    none: "Ningún programa coincide. Prueba quitar un filtro.",
+    error: "No se pudieron cargar los programas. Actualiza la página o abre el sitio desde un servidor web en vez de hacer doble clic en el archivo.",
+    footer: "Las reglas y fechas pueden cambiar. Confirma siempre en la página oficial antes de solicitar. Este sitio no está afiliado a los programas listados."
+  }
+};
+
+const $ = id => document.getElementById(id);
+let programs = null;
+let failed = false;
+let lang = (navigator.language || "en").startsWith("es") ? "es" : "en";
+try {
+  const saved = localStorage.getItem("lang");
+  if (TEXT[saved]) lang = saved;
+} catch { /* storage may be blocked */ }
+
+function el(tag, className, ...children) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.append(...children);
+  return node;
+}
+
+// Read "2027-08-16" as a local date, so it never shifts by a day.
+function toDate(iso) {
+  const [year, month, day] = iso.split("-").map(Number);
+  return new Date(year, month - 1, day);
+}
+const formatDate = iso =>
+  toDate(iso).toLocaleDateString(lang === "es" ? "es-US" : "en-US", { year: "numeric", month: "short", day: "numeric" });
+
+// Ignore capitals and accents when searching.
+const normalize = text => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+function isExpired(program) {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  return program.status === "confirmed" && toDate(program.deadline) < today;
+}
+
+// Related words for each field, in English and Spanish, without accents.
+// Word beginnings work: "biolog" covers biology, biologist and biologia.
+// To teach the search a new word, add it to a list here.
+// Each program lists its fields under "topics" in programs.json.
+const RELATED = {
+  computing: ["codi", "code", "comput", "program", "software", "develop", "desarroll", "informatic", "web", "website", "app", "apps", "ai", "ia", "artificial intelligence", "inteligencia artificial", "machine learning", "data", "datos", "cyber", "ciber", "tech", "tecnolog", "game", "gaming", "videojuego", "robot", "python", "java", "javascript", "information systems", "computer science", "ciencias de la computacion", "data science", "ciencia de datos", "web design", "diseno web"],
+  engineering: ["engineer", "ingenier", "mechanic", "mecanic", "electric", "civil", "industrial", "aerospac", "aeroespac", "robot", "tech", "tecnolog", "automat", "biomedic"],
+  math: ["math", "matem", "statistic", "estadistic", "calculus", "calculo", "algebra", "data", "datos"],
+  biology: ["biolog", "biotech", "biotec", "genetic", "microbio", "neurosci", "neurocien", "zoolog", "botan", "life science", "ciencias de la vida", "science", "ciencia"],
+  physical: ["chemi", "quimic", "physics", "physicist", "fisic", "astronom", "geolog", "science", "ciencia"],
+  environment: ["environment", "ambient", "ocean", "marine", "marin", "climat", "clima", "weather", "meteorolog", "ecolog", "sustainab", "sostenib", "geograph", "geograf", "science", "ciencia"],
+  health: ["health", "salud", "medic", "nurs", "enfermer", "doctor", "premed", "pre-med", "dental", "dentist", "pharma", "farmac", "physician", "therap", "terapi", "biomedic", "physical therapy", "terapia fisica"],
+  teaching: ["teach", "educat", "educac", "maestr", "docen", "ensen"],
+  other: ["business", "negocio", "account", "contabil", "marketing", "finance", "finanz", "art", "arts", "arte", "artes", "music", "design", "diseno", "law", "derecho", "history", "historia", "english", "psycholog", "psicolog", "journalis", "periodis", "communicat", "comunicac", "social work", "trabajo social", "political science", "ciencias politicas"]
+};
+const PHRASES = Object.values(RELATED).flat().filter(term => term.includes(" "));
+const FILLER = new Set(["a", "and", "the", "in", "for", "of", "to", "scholarship", "scholarships", "grant", "grants", "major", "majors", "student", "students", "y", "e", "de", "del", "la", "las", "el", "los", "en", "para", "beca", "becas", "carrera", "carreras", "estudiante", "estudiantes"]);
+
+// Does a typed word belong to a related word? Phrases and short words must match exactly.
+function isRelated(word, term) {
+  if (word === term) return true;
+  if (word.includes(" ")) return false;
+  return (word.length >= 3 && term.startsWith(word)) || (term.length >= 4 && word.startsWith(term));
+}
+
+// "becas for machine learning" becomes ["machine learning"].
+function searchTerms(text) {
+  let rest = ` ${normalize(text).replace(/[^a-z0-9.-]+/g, " ").trim()} `;
+  const terms = [];
+  for (const phrase of PHRASES) {
+    if (rest.includes(` ${phrase} `)) {
+      terms.push(phrase);
+      rest = rest.replace(` ${phrase} `, " ");
+    }
+  }
+  return terms.concat(rest.split(" ").filter(word => word && !FILLER.has(word)));
+}
+
+function matchesSearch(program, terms) {
+  const text = " " + normalize([
+    program.name, program.organization,
+    ...["en", "es"].flatMap(l => [program.summary[l], ...program.requirements[l]])
+  ].join(" ")).replace(/[^a-z0-9.-]+/g, " ");
+  // Programs open to any major cover every field.
+  const topics = program.anyMajor ? Object.keys(RELATED) : program.topics || [];
+  return terms.every(term =>
+    text.includes(` ${term}`) || topics.some(topic => RELATED[topic].some(word => isRelated(term, word))));
+}
+
+function matches(program) {
+  const level = $("level").value;
+  const major = $("major").value;
+  return !isExpired(program)
+    && (!level || program.levels.includes(level))
+    && (!major || (major === "any") === Boolean(program.anyMajor))
+    && (!$("latino").checked || program.latinoFocused)
+    && (!$("daca").checked || program.dacaOrUndocumented)
+    && matchesSearch(program, searchTerms($("search").value));
+}
+
+// Confirmed deadlines first, then unconfirmed, then closed. Earliest date first.
+const ORDER = { confirmed: 0, unconfirmed: 1, closed: 2 };
+const sortDate = p => p.deadline || p.lastCycle?.close || "";
+const compare = (a, b) => ORDER[a.status] - ORDER[b.status] || sortDate(a).localeCompare(sortDate(b));
+
+function deadlineInfo(program) {
+  const t = TEXT[lang];
+  if (program.status === "confirmed") {
+    const info = el("dd", "", formatDate(program.deadline));
+    if (program.deadlineNote) info.append(el("span", "note", program.deadlineNote[lang]));
+    return info;
+  }
+  if (program.status === "closed") return el("dd", "", t.closed, el("span", "note", t.closedNote));
+  const { open, close } = program.lastCycle;
+  const range = open ? `${formatDate(open)} – ${formatDate(close)}` : `${t.due} ${formatDate(close)}`;
+  return el("dd", "", t.unconfirmed, el("span", "note", `${t.lastCycle} ${range}`));
+}
+
+function renderProgram(program) {
+  const t = TEXT[lang];
+  const tags = [program.anyMajor ? t.anyMajor : t.stemOnly, ...program.levels.map(level => t[level])];
+  if (program.latinoFocused) tags.push(t.latinoFilter);
+
+  const main = el("div", "",
+    el("h2", "", program.name),
+    el("p", "org", program.organization),
+    el("p", "tags", tags.join(" · ")),
+    el("p", "", program.summary[lang]),
+    el("ul", "", ...program.requirements[lang].map(item => el("li", "", item)))
+  );
+  if (program.warning) {
+    main.append(el("p", "warning", el("strong", "", t.important), " ", program.warning[lang]));
+  }
+
+  const link = el("a", "apply", t.official);
+  link.href = program.url;
+  link.setAttribute("aria-label", `${t.official}: ${program.name}`);
+
+  const side = el("div", "",
+    el("dl", "facts",
+      el("dt", "", t.deadline), deadlineInfo(program),
+      el("dt", "", t.award), el("dd", "", program.award[lang])),
+    link,
+    el("p", "verified", `${t.verified}: ${formatDate(program.lastVerified)}`)
+  );
+  return el("article", "program", main, side);
+}
+
+function render() {
+  const t = TEXT[lang];
+  if (failed) { $("count").textContent = t.error; return; }
+  if (!programs) return;
+  const visible = programs.filter(matches).sort(compare);
+  $("count").textContent = visible.length ? t.count(visible.length) : t.none;
+  $("programs").replaceChildren(...visible.map(renderProgram));
+}
+
+function setLanguage(next) {
+  lang = next;
+  document.documentElement.lang = lang;
+  document.title = TEXT[lang].title;
+  document.querySelectorAll("[data-i18n]").forEach(node => { node.textContent = TEXT[lang][node.dataset.i18n]; });
+  document.querySelectorAll("[data-lang]").forEach(button => button.setAttribute("aria-pressed", button.dataset.lang === lang));
+  render();
+}
+
+document.querySelectorAll("[data-lang]").forEach(button => button.addEventListener("click", () => {
+  setLanguage(button.dataset.lang);
+  try { localStorage.setItem("lang", lang); } catch { /* storage may be blocked */ }
+}));
+$("filters").addEventListener("input", render);
+$("filters").addEventListener("submit", event => event.preventDefault());
+
+setLanguage(lang);
+fetch("programs.json")
+  .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
+  .then(data => { programs = data; })
+  .catch(error => { console.error(error); failed = true; })
+  .then(render);

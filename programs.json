@@ -1,0 +1,237 @@
+[
+  {
+    "id": "taco-bell-live-mas",
+    "name": "Live Más Scholarship",
+    "organization": "Taco Bell Foundation",
+    "url": "https://www.tacobellfoundation.org/live-mas-scholarship/",
+    "anyMajor": true,
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-01-05",
+    "deadlineNote": { "en": "8 PM New York time", "es": "8 PM, hora de Nueva York" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "$5,000, $10,000 or $25,000", "es": "$5,000, $10,000 o $25,000" },
+    "summary": {
+      "en": "For young people with a passion and a plan for their education. You apply with a two-minute video or a short essay.",
+      "es": "Para jóvenes con una pasión y un plan para sus estudios. Se solicita con un video de dos minutos o un ensayo corto."
+    },
+    "requirements": {
+      "en": ["Age 16 to 26", "On track to finish high school or a GED, or enrolled in college or trade school", "No GPA, test scores, transcripts or recommendation letters needed", "Legal resident of the U.S.; the page we checked doesn't mention DACA, so ask before applying"],
+      "es": ["Tener entre 16 y 26 años", "Estar por terminar high school o el GED, o estar inscrito/a en una universidad o escuela técnica", "No se piden GPA, exámenes, expediente académico ni cartas de recomendación", "Ser residente legal de EE. UU.; la página que revisamos no menciona DACA, así que pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "amazon-future-engineer",
+    "topics": ["computing", "engineering"],
+    "name": "Amazon Future Engineer Scholarship",
+    "organization": "Amazon",
+    "url": "https://www.amazonfutureengineer.com/scholarships",
+    "levels": ["hs"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": true,
+    "status": "confirmed",
+    "deadline": "2027-01-05",
+    "deadlineNote": { "en": "Teacher recommendation due January 8", "es": "La recomendación de un maestro vence el 8 de enero" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "Up to $10,000 a year for four years", "es": "Hasta $10,000 al año durante cuatro años" },
+    "summary": {
+      "en": "For high school seniors with financial need who plan to study computer science or engineering. Scholars may also get a paid Amazon internship.",
+      "es": "Para estudiantes del último año de high school con necesidad económica que planean estudiar informática o ingeniería. También podrían obtener una pasantía pagada en Amazon."
+    },
+    "requirements": {
+      "en": ["GPA of 2.3 or higher", "Show financial need", "Have taken or be taking a computer science, engineering or robotics course, or take Amazon's assessment instead", "Plan to earn a bachelor's degree", "Be authorized to work in the U.S., for example with an Employment Authorization Document (EAD)"],
+      "es": ["GPA de 2.3 o más", "Demostrar necesidad económica", "Haber tomado o estar tomando un curso de informática, ingeniería o robótica, o hacer la evaluación de Amazon", "Planear obtener una licenciatura (bachelor's)", "Tener autorización para trabajar en EE. UU., por ejemplo con un Documento de Autorización de Empleo (EAD)"]
+    }
+  },
+  {
+    "id": "snc-stem",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment"],
+    "name": "SNC STEM Scholarship",
+    "organization": "SNC, through Scholarship America",
+    "url": "https://scholarshipamerica.org/scholarship/snc/",
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-01-13",
+    "deadlineNote": { "en": "4 PM New York time", "es": "4 PM, hora de Nueva York" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "$7,500 (five awards)", "es": "$7,500 (cinco becas)" },
+    "summary": {
+      "en": "For students with strong grades and financial need who are pursuing a non-medical STEM career.",
+      "es": "Para estudiantes con buenas calificaciones y necesidad económica que buscan una carrera STEM no médica."
+    },
+    "requirements": {
+      "en": ["GPA of 3.5 or higher", "Show financial need", "Non-medical STEM major", "U.S. citizen"],
+      "es": ["GPA de 3.5 o más", "Demostrar necesidad económica", "Carrera STEM no médica", "Ser ciudadano/a de EE. UU."]
+    }
+  },
+  {
+    "id": "noaa-hollings",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment", "teaching"],
+    "name": "Hollings Undergraduate Scholarship",
+    "organization": "National Oceanic and Atmospheric Administration (NOAA)",
+    "url": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-01-31",
+    "deadlineNote": { "en": "11:59 PM New York time", "es": "11:59 PM, hora de Nueva York" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "Up to $40,000, including a paid summer internship", "es": "Hasta $40,000, incluida una pasantía de verano pagada" },
+    "summary": {
+      "en": "Two years of support for students in ocean, environmental, computer and other sciences, math or engineering.",
+      "es": "Dos años de apoyo para estudiantes de ciencias oceánicas, ambientales, informáticas y otras, matemáticas o ingeniería."
+    },
+    "requirements": {
+      "en": ["Full-time second-year student in a four-year program, or third-year in a five-year program", "Community college students applying to transfer to a four-year college can also apply", "GPA of 3.0 or higher", "Declared major in a field related to NOAA's work", "U.S. citizen"],
+      "es": ["Estudiante a tiempo completo de segundo año en un programa de cuatro años, o de tercer año en uno de cinco", "También pueden solicitar estudiantes de community college que estén solicitando transferirse a una universidad de cuatro años", "GPA de 3.0 o más", "Carrera declarada en un campo relacionado con el trabajo de NOAA", "Ser ciudadano/a de EE. UU."]
+    }
+  },
+  {
+    "id": "nys-stem-incentive",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment"],
+    "name": "NYS STEM Incentive Program",
+    "organization": "New York State Higher Education Services Corporation (HESC)",
+    "url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/nys-science-technology-engineering-and-mathematics-stem-incentive",
+    "levels": ["hs"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": true,
+    "status": "confirmed",
+    "deadline": "2027-08-15",
+    "deadlineNote": {
+      "en": "State pages list both August 15 and 16. We show the earlier date.",
+      "es": "Las páginas del estado indican el 15 y el 16 de agosto. Mostramos la fecha más temprana."
+    },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "Tuition, up to a cap", "es": "Matrícula, hasta un límite" },
+    "summary": {
+      "en": "Helps pay tuition for top New York high school graduates who study STEM at a SUNY or CUNY college.",
+      "es": "Ayuda a pagar la matrícula de los mejores graduados de high school de Nueva York que estudien STEM en SUNY o CUNY."
+    },
+    "requirements": {
+      "en": ["Rank in the top 10% of your New York high school class", "Start full-time at SUNY or CUNY the fall after you graduate", "Study an approved STEM major and keep a 2.5 GPA", "Undocumented students must apply for NYS DREAM Act eligibility first"],
+      "es": ["Estar en el 10% superior de tu clase en una high school de Nueva York", "Empezar a tiempo completo en SUNY o CUNY el otoño después de graduarte", "Estudiar una carrera STEM aprobada y mantener un GPA de 2.5", "Los estudiantes indocumentados primero deben solicitar elegibilidad para el DREAM Act de NYS"]
+    },
+    "warning": {
+      "en": "You must live in New York and work in an approved STEM job for five years. If you don't, the award becomes a loan with interest.",
+      "es": "Debes vivir en Nueva York y trabajar en un empleo STEM aprobado durante cinco años. Si no lo haces, la beca se convierte en un préstamo con intereses."
+    }
+  },
+  {
+    "id": "hsf-scholar",
+    "name": "HSF Scholar Program",
+    "organization": "Hispanic Scholarship Fund",
+    "url": "https://www.hsf.net/scholarship",
+    "anyMajor": true,
+    "levels": ["hs", "college"],
+    "latinoFocused": true,
+    "dacaOrUndocumented": true,
+    "status": "unconfirmed",
+    "lastCycle": { "open": "2026-01-05", "close": "2026-02-15" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "$500 to $5,000", "es": "$500 a $5,000" },
+    "summary": {
+      "en": "Scholarships for Hispanic students, with amounts based on relative need. All majors can apply, including STEM.",
+      "es": "Becas para estudiantes hispanos, con montos según la necesidad relativa. Se aceptan todas las carreras, incluidas las de STEM."
+    },
+    "requirements": {
+      "en": ["Identify as Hispanic", "GPA of 3.0 in high school or 2.5 in college", "Enroll full-time at a four-year university", "U.S. citizen, permanent resident, or DACA recipient", "Submit the FAFSA"],
+      "es": ["Identificarte como hispano/a", "GPA de 3.0 en high school o 2.5 en la universidad", "Inscribirte a tiempo completo en una universidad de cuatro años", "Ser ciudadano/a de EE. UU., residente permanente o beneficiario/a de DACA", "Presentar la FAFSA"]
+    }
+  },
+  {
+    "id": "scholarshpe",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment"],
+    "name": "ScholarSHPE",
+    "organization": "Society of Hispanic Professional Engineers (SHPE)",
+    "url": "https://shpe.org/engage/programs/scholarshpe/",
+    "levels": ["hs", "college"],
+    "latinoFocused": true,
+    "dacaOrUndocumented": true,
+    "status": "unconfirmed",
+    "lastCycle": { "open": "2026-02-02", "close": "2026-02-16" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "Varies", "es": "Varía" },
+    "summary": {
+      "en": "One application for many STEM scholarships. The last application window was only two weeks long.",
+      "es": "Una sola solicitud para muchas becas STEM. El último período de solicitud duró solo dos semanas."
+    },
+    "requirements": {
+      "en": ["Be an active SHPE member", "GPA of 2.5 or higher", "Declared STEM major at an accredited U.S. college", "Citizenship is not required for SHPE-funded awards, but some sponsors require it"],
+      "es": ["Ser miembro activo de SHPE", "GPA de 2.5 o más", "Carrera STEM declarada en una universidad acreditada de EE. UU.", "No se exige ciudadanía para las becas financiadas por SHPE, pero algunos patrocinadores sí la exigen"]
+    }
+  },
+  {
+    "id": "hitec",
+    "topics": ["computing"],
+    "name": "HITEC Foundation Scholarship",
+    "organization": "HITEC Foundation",
+    "url": "https://hitecglobal.org/foundation",
+    "levels": ["hs", "college"],
+    "latinoFocused": true,
+    "dacaOrUndocumented": true,
+    "status": "unconfirmed",
+    "lastCycle": { "open": "2026-01-16", "close": "2026-03-16" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "Up to $5,000", "es": "Hasta $5,000" },
+    "summary": {
+      "en": "For students who are studying, or plan to study, technology or a related field.",
+      "es": "Para quienes estudian o planean estudiar tecnología o un campo relacionado."
+    },
+    "requirements": {
+      "en": ["GPA of 3.0 or higher", "Technology or related major", "U.S. citizen, permanent resident, or active DACA status"],
+      "es": ["GPA de 3.0 o más", "Carrera de tecnología o relacionada", "Ser ciudadano/a de EE. UU., residente permanente o tener DACA vigente"]
+    }
+  },
+  {
+    "id": "gmis",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment", "health"],
+    "name": "Great Minds in STEM Scholarship",
+    "organization": "Great Minds in STEM (GMiS)",
+    "url": "https://greatmindsinstem.org/?p=1039",
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "unconfirmed",
+    "lastCycle": { "close": "2026-05-08" },
+    "lastVerified": "2026-12-22",
+    "award": { "en": "$500 to $5,000", "es": "$500 a $5,000" },
+    "summary": {
+      "en": "Scholarships for STEM and health majors at two-year and four-year colleges.",
+      "es": "Becas para carreras de STEM y salud en universidades de dos y cuatro años."
+    },
+    "requirements": {
+      "en": ["GPA of 3.0 for merit awards; some other awards accept 2.5", "STEM or health-related major", "Enrolled or planning to enroll in the fall", "The page we checked doesn't state citizenship rules, so ask before applying"],
+      "es": ["GPA de 3.0 para las becas por mérito; algunas otras aceptan 2.5", "Carrera de STEM o de salud", "Estar inscrito/a o planear inscribirte en el otoño", "La página que revisamos no indica reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "nys-math-science-teaching",
+    "topics": ["teaching", "math", "biology", "physical"],
+    "name": "NYS Math and Science Teaching Incentive Program",
+    "organization": "New York State Higher Education Services Corporation (HESC)",
+    "url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/nys-math-and-science-teaching-incentive-program",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": true,
+    "status": "closed",
+    "lastVerified": "2026-12-22",
+    "award": { "en": "Up to $7,070 a year (2026-27)", "es": "Hasta $7,070 al año (2026-27)" },
+    "summary": {
+      "en": "For college students preparing to teach math or science in grades 7 to 12.",
+      "es": "Para universitarios que se preparan para enseñar matemáticas o ciencias en los grados 7 a 12."
+    },
+    "requirements": {
+      "en": ["Full-time in an approved teaching program at a New York college", "GPA of 2.5 or higher", "Live in New York for at least 12 months", "Undocumented students must apply for NYS DREAM Act eligibility first"],
+      "es": ["Estudiar a tiempo completo en un programa docente aprobado en una universidad de Nueva York", "GPA de 2.5 o más", "Haber vivido en Nueva York al menos 12 meses", "Los estudiantes indocumentados primero deben solicitar elegibilidad para el DREAM Act de NYS"]
+    },
+    "warning": {
+      "en": "You must teach math or science full-time in a New York school (grades 7 to 12) for five years. If you don't, the award becomes a loan with interest.",
+      "es": "Debes enseñar matemáticas o ciencias a tiempo completo en una escuela de Nueva York (grados 7 a 12) durante cinco años. Si no lo haces, la beca se convierte en un préstamo con intereses."
+    }
+  }
+]
