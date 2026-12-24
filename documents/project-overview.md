@@ -9,6 +9,7 @@ In English and Spanish.
 - stem.html: STEM programs
 - social-sciences.html: social science programs
 - styles.css: the design
+- fonts/: Sansita (headings) and Asap (text), with their licenses
 - app.js: search, filters, languages, hiding expired programs
 - programs.json: the scholarship listings for every page
 

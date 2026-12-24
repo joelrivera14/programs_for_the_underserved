@@ -3,8 +3,6 @@ const TEXT = {
   en: {
     homeTitle: "¡Ponte las pilas! Scholarships for New York students",
     homeHeading: "Scholarships and grants for New York students",
-    homeIntro: "Open to all, with a focus on Latino students in high school and college.",
-    choose: "What do you want to study?",
     stemCard: "Science, technology, engineering and math",
     socialCard: "Psychology, social work, political science, economics and more",
     socialTitle: "Social science scholarships for New York students",
@@ -38,13 +36,11 @@ const TEXT = {
     count: n => n === 1 ? "1 program" : `${n} programs`,
     none: "No programs match. Try clearing a filter.",
     error: "The programs could not load. Refresh the page, or open the site through a web server instead of double-clicking the file.",
-    footer: "Rules and dates can change. Always confirm on the official page before you apply. This site is not affiliated with the programs listed."
+    footer: "Rules and dates can change."
   },
   es: {
     homeTitle: "¡Ponte las pilas! Becas para estudiantes de Nueva York",
     homeHeading: "Becas y ayudas para estudiantes de Nueva York",
-    homeIntro: "Para todos, con enfoque en estudiantes latinos de high school y universidad.",
-    choose: "¿Qué quieres estudiar?",
     stemCard: "Ciencias, tecnología, ingeniería y matemáticas",
     socialCard: "Psicología, trabajo social, ciencias políticas, economía y más",
     socialTitle: "Becas de ciencias sociales para estudiantes de Nueva York",
@@ -78,7 +74,7 @@ const TEXT = {
     count: n => n === 1 ? "1 programa" : `${n} programas`,
     none: "Ningún programa coincide. Prueba quitar un filtro.",
     error: "No se pudieron cargar los programas. Actualiza la página o abre el sitio desde un servidor web en vez de hacer doble clic en el archivo.",
-    footer: "Las reglas y fechas pueden cambiar. Confirma siempre en la página oficial antes de solicitar. Este sitio no está afiliado a los programas listados."
+    footer: "Las reglas y fechas pueden cambiar."
   }
 };
 

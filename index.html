@@ -12,55 +12,51 @@
   </head>
   <body data-section="home">
     <header class="site-header">
-      <div class="wrap">
-        <div class="topbar">
-          <a class="logo" href="index.html" lang="es">
-            <svg viewBox="0 0 28 46" aria-hidden="true">
-              <rect x="9" y="0" width="10" height="6" rx="2" />
-              <rect x="0" y="5" width="28" height="41" rx="5" />
-              <path d="M16 11 6 28h7l-2 13 11-18h-7z" />
-            </svg>
-            <span>¡Ponte <span>las pilas!</span></span>
-          </a>
-          <div class="lang" role="group" aria-label="Language / Idioma">
-            <button type="button" data-lang="en" lang="en">English</button>
-            <button type="button" data-lang="es" lang="es">Español</button>
-          </div>
+      <div class="topbar">
+        <a class="logo" href="index.html" lang="es">
+          <span>¡Ponte <span>las pilas!</span></span>
+        </a>
+        <div class="lang" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="en" lang="en">English</button>
+          <button type="button" data-lang="es" lang="es">Español</button>
         </div>
-        <h1 data-i18n="homeHeading">
-          Scholarships and grants for New York students
-        </h1>
-        <p class="intro" data-i18n="homeIntro">
-          Open to all, with a focus on Latino students in high school and
-          college.
-        </p>
       </div>
     </header>
 
-    <main class="wrap">
-      <h2 id="choose" class="choose" data-i18n="choose">
-        What do you want to study?
-      </h2>
-      <nav class="sections" aria-labelledby="choose">
-        <a href="stem.html"
-          ><strong data-i18n="stemOnly">STEM</strong>
-          <span data-i18n="stemCard"
-            >Science, technology, engineering and math</span
-          ></a
-        >
-        <a href="social-sciences.html"
-          ><strong data-i18n="socialOnly">Social sciences</strong>
-          <span data-i18n="socialCard"
-            >Psychology, social work, political science, economics and
-            more</span
-          ></a
-        >
-      </nav>
+    <main class="wrap layout">
+      <div class="page-title">
+        <h1 data-i18n="homeHeading">
+          Scholarships and grants for New York students
+        </h1>
+      </div>
+      <div>
+        <nav class="sections">
+          <a class="to-stem" href="stem.html"
+            ><svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <path
+                d="M18 5h12M20 5v13L8 38a4 4 0 0 0 3.5 6h25a4 4 0 0 0 3.5-6L28 18V5M13.5 30h21M21 37h.1M28 35h.1"
+              /></svg
+            ><strong data-i18n="stemOnly">STEM</strong>
+            <span data-i18n="stemCard"
+              >Science, technology, engineering and math</span
+            ></a
+          >
+          <a class="to-social" href="social-sciences.html"
+            ><svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="17" cy="17" r="7" />
+              <path
+                d="M4 42v-3a13 13 0 0 1 26 0v3M31 10.5a7 7 0 0 1 0 13M36 29a13 13 0 0 1 8 10v3"
+              /></svg
+            ><strong data-i18n="socialOnly">Social sciences</strong>
+            <span data-i18n="socialCard"
+              >Psychology, social work, political science, economics and
+              more</span
+            ></a
+          >
+        </nav>
+      </div>
     </main>
 
-    <footer class="wrap">
-      <p data-i18n="footer">Rules and dates can change.</p>
-    </footer>
     <script src="app.js"></script>
   </body>
 </html>

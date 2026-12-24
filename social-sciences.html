@@ -9,55 +9,57 @@
 </head>
 <body data-section="social">
   <header class="site-header">
-    <div class="wrap">
-      <div class="topbar">
-        <a class="logo" href="index.html" lang="es">
-          <svg viewBox="0 0 28 46" aria-hidden="true"><rect x="9" y="0" width="10" height="6" rx="2"/><rect x="0" y="5" width="28" height="41" rx="5"/><path d="M16 11 6 28h7l-2 13 11-18h-7z"/></svg>
-          <span>¡Ponte <span>las pilas!</span></span>
-        </a>
-        <div class="lang" role="group" aria-label="Language / Idioma">
-          <button type="button" data-lang="en" lang="en">English</button>
-          <button type="button" data-lang="es" lang="es">Español</button>
-        </div>
+    <div class="topbar">
+      <a class="logo" href="index.html" lang="es">
+        <span>¡Ponte <span>las pilas!</span></span>
+      </a>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" lang="en">English</button>
+        <button type="button" data-lang="es" lang="es">Español</button>
       </div>
-      <h1 data-i18n="socialTitle">Social science scholarships for New York students</h1>
-      <p class="intro" data-i18n="socialIntro">Find money for college in psychology, social work, political science, economics and other social sciences. Open to all, with a focus on Latino students in high school and college.</p>
     </div>
   </header>
 
-  <main class="wrap">
-    <form id="filters" class="filters">
-      <div class="field grow">
-        <label for="search" data-i18n="searchLabel">Search</label>
-        <input id="search" type="search" autocomplete="off">
-      </div>
-      <div class="field">
-        <label for="level" data-i18n="levelLabel">I am in</label>
-        <select id="level">
-          <option value="" data-i18n="levelAny">High school or college</option>
-          <option value="hs" data-i18n="levelHs">High school (senior)</option>
-          <option value="college" data-i18n="levelCollege">College</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="major" data-i18n="majorLabel">Major</label>
-        <select id="major">
-          <option value="" data-i18n="majorAll">All programs</option>
-          <option value="social" data-i18n="socialOnly">Social sciences</option>
-          <option value="any" data-i18n="anyMajor">Any major</option>
-        </select>
-      </div>
-      <label class="check"><input id="latino" type="checkbox"> <span data-i18n="latinoFilter">Latino-focused</span></label>
-      <label class="check"><input id="daca" type="checkbox"> <span data-i18n="dacaFilter">DACA or undocumented options</span></label>
-    </form>
+  <main class="wrap layout">
+    <div class="page-title">
+      <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="17" r="7"/><path d="M4 42v-3a13 13 0 0 1 26 0v3M31 10.5a7 7 0 0 1 0 13M36 29a13 13 0 0 1 8 10v3"/></svg>
+      <h1 data-i18n="socialTitle">Social science scholarships for New York students</h1>
+      <p class="intro" data-i18n="socialIntro">Find money for college in psychology, social work, political science, economics and other social sciences. Open to all, with a focus on Latino students in high school and college.</p>
+    </div>
+    <div>
+      <form id="filters" class="filters">
+        <div class="field grow">
+          <label for="search" data-i18n="searchLabel">Search</label>
+          <input id="search" type="search" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="level" data-i18n="levelLabel">I am in</label>
+          <select id="level">
+            <option value="" data-i18n="levelAny">High school or college</option>
+            <option value="hs" data-i18n="levelHs">High school (senior)</option>
+            <option value="college" data-i18n="levelCollege">College</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="major" data-i18n="majorLabel">Major</label>
+          <select id="major">
+            <option value="" data-i18n="majorAll">All programs</option>
+            <option value="social" data-i18n="socialOnly">Social sciences</option>
+            <option value="any" data-i18n="anyMajor">Any major</option>
+          </select>
+        </div>
+        <label class="check"><input id="latino" type="checkbox"> <span data-i18n="latinoFilter">Latino-focused</span></label>
+        <label class="check"><input id="daca" type="checkbox"> <span data-i18n="dacaFilter">DACA or undocumented options</span></label>
+      </form>
 
-    <p id="count" class="count" role="status"></p>
-    <div id="programs"></div>
-    <noscript>This page needs JavaScript to show the programs. / Esta página necesita JavaScript para mostrar los programas.</noscript>
+      <p id="count" class="count" role="status"></p>
+      <div id="programs"></div>
+      <noscript>This page needs JavaScript to show the programs. / Esta página necesita JavaScript para mostrar los programas.</noscript>
+    </div>
   </main>
 
   <footer class="wrap">
-    <p data-i18n="footer">Rules and dates can change. Always confirm on the official page before you apply. This site is not affiliated with the programs listed.</p>
+    <p data-i18n="footer">Rules and dates can change.</p>
   </footer>
   <script src="app.js"></script>
 </body>
