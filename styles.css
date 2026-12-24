@@ -1,5 +1,5 @@
 @font-face { font-family: Sansita; font-weight: 700; font-display: swap; src: url("fonts/sansita-700.woff2") format("woff2"); }
-@font-face { font-family: Sansita; font-weight: 800; font-display: swap; src: url("fonts/sansita-800.woff2") format("woff2"); }
+@font-face { font-family: "Sansita Swashed"; font-weight: 600; font-display: swap; src: url("fonts/sansita-swashed-600.woff2") format("woff2"); }
 @font-face { font-family: Asap; font-weight: 400 700; font-display: swap; src: url("fonts/asap.woff2") format("woff2"); }
 :root {
   --heading: Sansita, system-ui, sans-serif;
@@ -9,14 +9,16 @@
   --line: #d5dbe6;
   --blue: #173f8a;
   --green: #0b6654;
+  --light-green: #0d7d67;
   --red: #b5381f;
+  --light-red: #cb3f23;
   --marigold: #ffb81c;
   --warn-bg: #fff3d6;
 }
 * { box-sizing: border-box; }
 /* Each page's colors: accent for links and buttons, header background, header text, logo highlight. */
-body { --accent: var(--green); --head-bg: var(--green); --head-text: #fff; --head-mark: var(--marigold); }
-body[data-section="social"] { --accent: var(--red); --head-bg: var(--red); }
+body { --accent: var(--green); --accent-light: var(--light-green); --head-bg: var(--green); --head-text: #fff; --head-mark: var(--marigold); }
+body[data-section="social"] { --accent: var(--red); --accent-light: var(--light-red); --head-bg: var(--red); }
 body[data-section="home"] { --head-bg: var(--marigold); --head-text: var(--ink); --head-mark: var(--blue); }
 body {
   margin: 0;
@@ -24,7 +26,7 @@ body {
   background: #fff;
   font: 1rem/1.55 var(--body);
 }
-h1, h2, .logo, .sections strong { font-family: var(--heading); }
+h1, h2, .sections strong { font-family: var(--heading); }
 .wrap { width: 100%; max-width: 90rem; padding-inline: 1.25rem; }
 :focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
 
@@ -57,22 +59,23 @@ h1 { margin: 0; font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
 .facts dt { color: var(--muted); font-size: .9rem; }
 .facts dd { margin: 0 0 .75rem; font-weight: 600; }
 .facts .note { display: block; font-weight: 400; }
-.apply { display: inline-block; padding: .65rem 1rem; color: #fff; background: var(--accent); border-radius: 4px; font-weight: 600; text-decoration: none; }
-.apply:hover { background: var(--ink); }
+.apply { display: inline-block; padding: .65rem 1rem; color: #fff; background: var(--accent); border-radius: 4px; font-weight: 600; text-decoration: none; transition: background-color .15s; }
+.apply:hover { background: var(--accent-light); }
 .verified { margin: .6rem 0 0; font-size: .875rem; color: var(--muted); }
 footer { margin-top: 1rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--line); color: var(--muted); }
 
 .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
-.logo { color: inherit; font-size: 1.9rem; font-weight: 800; line-height: .95; text-decoration: none; }
+.logo { color: inherit; font: 600 1.9rem/.95 "Sansita Swashed", var(--heading); text-decoration: none; }
 .logo span span { display: block; color: var(--head-mark); }
 .logo:hover { text-decoration: underline; }
 .icon { width: 3.75rem; height: 3.75rem; fill: none; stroke: var(--marigold); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .page-title .icon { display: none; stroke: var(--accent); }
 .sections { display: grid; gap: 1.25rem; margin-block: 1.75rem 2.5rem; }
-.sections a { display: grid; align-content: start; gap: .4rem; padding: 1.5rem; color: #fff; border-radius: 10px; text-decoration: none; }
+.sections a { display: grid; align-content: start; gap: .4rem; padding: 1.5rem; color: #fff; border-radius: 10px; text-decoration: none; transition: background-color .15s; }
 .to-stem { background: var(--green); }
 .to-social { background: var(--red); }
-.sections a:hover { background: var(--ink); }
+.to-stem:hover { background: var(--light-green); }
+.to-social:hover { background: var(--light-red); }
 .sections strong { font-size: 1.9rem; line-height: 1.1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .15em; }
 
 @media (min-width: 46rem) {
