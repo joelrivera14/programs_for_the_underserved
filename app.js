@@ -1,6 +1,15 @@
 // Page text. English lives in index.html too, so the page reads well before this loads.
 const TEXT = {
   en: {
+    homeTitle: "¡Ponte las pilas! Scholarships for New York students",
+    homeHeading: "Scholarships and grants for New York students",
+    homeIntro: "Open to all, with a focus on Latino students in high school and college.",
+    choose: "What do you want to study?",
+    stemCard: "Science, technology, engineering and math",
+    socialCard: "Psychology, social work, political science, economics and more",
+    socialTitle: "Social science scholarships for New York students",
+    socialIntro: "Find money for college in psychology, social work, political science, economics and other social sciences. Open to all, with a focus on Latino students in high school and college.",
+    socialOnly: "Social sciences",
     title: "STEM scholarships for New York students",
     intro: "Find money for college in science, technology, engineering and math. Open to all, with a focus on Latino students in high school and college.",
     searchLabel: "Search",
@@ -32,6 +41,15 @@ const TEXT = {
     footer: "Rules and dates can change. Always confirm on the official page before you apply. This site is not affiliated with the programs listed."
   },
   es: {
+    homeTitle: "¡Ponte las pilas! Becas para estudiantes de Nueva York",
+    homeHeading: "Becas y ayudas para estudiantes de Nueva York",
+    homeIntro: "Para todos, con enfoque en estudiantes latinos de high school y universidad.",
+    choose: "¿Qué quieres estudiar?",
+    stemCard: "Ciencias, tecnología, ingeniería y matemáticas",
+    socialCard: "Psicología, trabajo social, ciencias políticas, economía y más",
+    socialTitle: "Becas de ciencias sociales para estudiantes de Nueva York",
+    socialIntro: "Encuentra dinero para estudiar psicología, trabajo social, ciencias políticas, economía y otras ciencias sociales. Para todos, con enfoque en estudiantes latinos de high school y universidad.",
+    socialOnly: "Ciencias sociales",
     title: "Becas STEM para estudiantes de Nueva York",
     intro: "Encuentra dinero para estudiar ciencias, tecnología, ingeniería y matemáticas. Para todos, con enfoque en estudiantes latinos de high school y universidad.",
     searchLabel: "Buscar",
@@ -63,6 +81,15 @@ const TEXT = {
     footer: "Las reglas y fechas pueden cambiar. Confirma siempre en la página oficial antes de solicitar. Este sitio no está afiliado a los programas listados."
   }
 };
+
+// Each page lists the programs that share one of its topics, plus those open to any major.
+// A page picks its section with data-section on <body>. Without one, it is the STEM page.
+const SECTIONS = {
+  home: { title: "homeTitle" },
+  stem: { title: "title", label: "stemOnly", topics: ["computing", "engineering", "math", "biology", "physical", "environment", "health"] },
+  social: { title: "socialTitle", label: "socialOnly", topics: ["psychology", "socialwork", "government", "economics", "society"] }
+};
+const section = SECTIONS[document.body.dataset.section || "stem"];
 
 const $ = id => document.getElementById(id);
 let programs = null;
@@ -110,7 +137,12 @@ const RELATED = {
   environment: ["environment", "ambient", "ocean", "marine", "marin", "climat", "clima", "weather", "meteorolog", "ecolog", "sustainab", "sostenib", "geograph", "geograf", "science", "ciencia"],
   health: ["health", "salud", "medic", "nurs", "enfermer", "doctor", "premed", "pre-med", "dental", "dentist", "pharma", "farmac", "physician", "therap", "terapi", "biomedic", "physical therapy", "terapia fisica"],
   teaching: ["teach", "educat", "educac", "maestr", "docen", "ensen"],
-  other: ["business", "negocio", "account", "contabil", "marketing", "finance", "finanz", "art", "arts", "arte", "artes", "music", "design", "diseno", "law", "derecho", "history", "historia", "english", "psycholog", "psicolog", "journalis", "periodis", "communicat", "comunicac", "social work", "trabajo social", "political science", "ciencias politicas"]
+  psychology: ["psycholog", "psicolog", "counsel", "consejer", "mental health", "salud mental", "behavior", "conducta", "social science", "social sciences", "ciencias sociales"],
+  socialwork: ["social work", "trabajo social", "social worker", "human services", "servicios sociales", "social science", "social sciences", "ciencias sociales"],
+  government: ["political science", "ciencias politicas", "politic", "government", "gobierno", "public policy", "politicas publicas", "public service", "servicio publico", "international relations", "relaciones internacionales", "social science", "social sciences", "ciencias sociales"],
+  economics: ["economics", "economist", "economia", "social science", "social sciences", "ciencias sociales"],
+  society: ["sociolog", "anthropolog", "antropolog", "criminolog", "criminal justice", "justicia penal", "geograph", "geograf", "ethnic studies", "estudios etnicos", "latino studies", "estudios latinos", "social science", "social sciences", "ciencias sociales"],
+  other: ["business", "negocio", "account", "contabil", "marketing", "finance", "finanz", "art", "arts", "arte", "artes", "music", "design", "diseno", "law", "derecho", "history", "historia", "english", "journalis", "periodis", "communicat", "comunicac"]
 };
 const PHRASES = Object.values(RELATED).flat().filter(term => term.includes(" "));
 const FILLER = new Set(["a", "and", "the", "in", "for", "of", "to", "scholarship", "scholarships", "grant", "grants", "major", "majors", "student", "students", "y", "e", "de", "del", "la", "las", "el", "los", "en", "para", "beca", "becas", "carrera", "carreras", "estudiante", "estudiantes"]);
@@ -150,6 +182,7 @@ function matches(program) {
   const level = $("level").value;
   const major = $("major").value;
   return !isExpired(program)
+    && (program.anyMajor || (program.topics || []).some(topic => section.topics.includes(topic)))
     && (!level || program.levels.includes(level))
     && (!major || (major === "any") === Boolean(program.anyMajor))
     && (!$("latino").checked || program.latinoFocused)
@@ -177,7 +210,7 @@ function deadlineInfo(program) {
 
 function renderProgram(program) {
   const t = TEXT[lang];
-  const tags = [program.anyMajor ? t.anyMajor : t.stemOnly, ...program.levels.map(level => t[level])];
+  const tags = [program.anyMajor ? t.anyMajor : t[section.label], ...program.levels.map(level => t[level])];
   if (program.latinoFocused) tags.push(t.latinoFilter);
 
   const main = el("div", "",
@@ -217,7 +250,7 @@ function render() {
 function setLanguage(next) {
   lang = next;
   document.documentElement.lang = lang;
-  document.title = TEXT[lang].title;
+  document.title = TEXT[lang][section.title];
   document.querySelectorAll("[data-i18n]").forEach(node => { node.textContent = TEXT[lang][node.dataset.i18n]; });
   document.querySelectorAll("[data-lang]").forEach(button => button.setAttribute("aria-pressed", button.dataset.lang === lang));
   render();
@@ -227,12 +260,15 @@ document.querySelectorAll("[data-lang]").forEach(button => button.addEventListen
   setLanguage(button.dataset.lang);
   try { localStorage.setItem("lang", lang); } catch { /* storage may be blocked */ }
 }));
-$("filters").addEventListener("input", render);
-$("filters").addEventListener("submit", event => event.preventDefault());
-
 setLanguage(lang);
-fetch("programs.json")
-  .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
-  .then(data => { programs = data; })
-  .catch(error => { console.error(error); failed = true; })
-  .then(render);
+
+// The home page has no program list.
+if ($("filters")) {
+  $("filters").addEventListener("input", render);
+  $("filters").addEventListener("submit", event => event.preventDefault());
+  fetch("programs.json")
+    .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
+    .then(data => { programs = data; })
+    .catch(error => { console.error(error); failed = true; })
+    .then(render);
+}

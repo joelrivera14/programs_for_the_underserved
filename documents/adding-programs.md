@@ -11,8 +11,9 @@ Status:
 - closed: closed, with no dates known
 
 Fields:
-- topics: the subjects it covers, using the names in RELATED in app.js
-- anyMajor: true if it is open to every major (topics not needed)
+- topics: the subjects it covers, using the names in RELATED in app.js.
+  They also decide which page shows it (see SECTIONS in app.js)
+- anyMajor: true if it is open to every major (topics not needed, shown on every page)
 - latinoFocused: true if it is for, or run by a group focused on, Latinos
 - dacaOrUndocumented: true only if the official rules support it
 - warning: any work commitment, or anything that can become a loan

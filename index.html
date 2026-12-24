@@ -1,58 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>STEM scholarships for New York students</title>
-  <meta name="description" content="STEM scholarships and grants for New York high school and college students, with a focus on Latino students. In English and Spanish.">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="wrap">
-      <div class="lang" role="group" aria-label="Language / Idioma">
-        <button type="button" data-lang="en" lang="en">English</button>
-        <button type="button" data-lang="es" lang="es">Español</button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>¡Ponte las pilas! Scholarships for New York students</title>
+    <meta
+      name="description"
+      content="Scholarships and grants for New York high school and college students, with a focus on Latino students. In English and Spanish."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-section="home">
+    <header class="site-header">
+      <div class="wrap">
+        <div class="topbar">
+          <a class="logo" href="index.html" lang="es">
+            <svg viewBox="0 0 28 46" aria-hidden="true">
+              <rect x="9" y="0" width="10" height="6" rx="2" />
+              <rect x="0" y="5" width="28" height="41" rx="5" />
+              <path d="M16 11 6 28h7l-2 13 11-18h-7z" />
+            </svg>
+            <span>¡Ponte <span>las pilas!</span></span>
+          </a>
+          <div class="lang" role="group" aria-label="Language / Idioma">
+            <button type="button" data-lang="en" lang="en">English</button>
+            <button type="button" data-lang="es" lang="es">Español</button>
+          </div>
+        </div>
+        <h1 data-i18n="homeHeading">
+          Scholarships and grants for New York students
+        </h1>
+        <p class="intro" data-i18n="homeIntro">
+          Open to all, with a focus on Latino students in high school and
+          college.
+        </p>
       </div>
-      <h1 data-i18n="title">STEM scholarships for New York students</h1>
-      <p class="intro" data-i18n="intro">Find money for college in science, technology, engineering and math. Open to all, with a focus on Latino students in high school and college.</p>
-    </div>
-  </header>
+    </header>
 
-  <main class="wrap">
-    <form id="filters" class="filters">
-      <div class="field grow">
-        <label for="search" data-i18n="searchLabel">Search</label>
-        <input id="search" type="search" autocomplete="off">
-      </div>
-      <div class="field">
-        <label for="level" data-i18n="levelLabel">I am in</label>
-        <select id="level">
-          <option value="" data-i18n="levelAny">High school or college</option>
-          <option value="hs" data-i18n="levelHs">High school (senior)</option>
-          <option value="college" data-i18n="levelCollege">College</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="major" data-i18n="majorLabel">Major</label>
-        <select id="major">
-          <option value="" data-i18n="majorAll">All programs</option>
-          <option value="stem" data-i18n="stemOnly">STEM</option>
-          <option value="any" data-i18n="anyMajor">Any major</option>
-        </select>
-      </div>
-      <label class="check"><input id="latino" type="checkbox"> <span data-i18n="latinoFilter">Latino-focused</span></label>
-      <label class="check"><input id="daca" type="checkbox"> <span data-i18n="dacaFilter">DACA or undocumented options</span></label>
-    </form>
+    <main class="wrap">
+      <h2 id="choose" class="choose" data-i18n="choose">
+        What do you want to study?
+      </h2>
+      <nav class="sections" aria-labelledby="choose">
+        <a href="stem.html"
+          ><strong data-i18n="stemOnly">STEM</strong>
+          <span data-i18n="stemCard"
+            >Science, technology, engineering and math</span
+          ></a
+        >
+        <a href="social-sciences.html"
+          ><strong data-i18n="socialOnly">Social sciences</strong>
+          <span data-i18n="socialCard"
+            >Psychology, social work, political science, economics and
+            more</span
+          ></a
+        >
+      </nav>
+    </main>
 
-    <p id="count" class="count" role="status"></p>
-    <div id="programs"></div>
-    <noscript>This page needs JavaScript to show the programs. / Esta página necesita JavaScript para mostrar los programas.</noscript>
-  </main>
-
-  <footer class="wrap">
-    <p data-i18n="footer">Rules and dates can change. Always confirm on the official page before you apply. This site is not affiliated with the programs listed.</p>
-  </footer>
-  <script src="app.js"></script>
-</body>
+    <footer class="wrap">
+      <p data-i18n="footer">Rules and dates can change.</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
 </html>

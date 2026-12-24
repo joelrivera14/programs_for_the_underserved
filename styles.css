@@ -48,6 +48,19 @@ h1 { font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1.1; margin: 1.5rem 0 .75
 .verified { margin: .6rem 0 0; font-size: .875rem; color: var(--muted); }
 footer { margin-top: 1rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid var(--line); color: var(--muted); }
 
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+.logo { display: inline-flex; align-items: center; gap: .7rem; color: #fff; font-size: 1.45rem; font-weight: 800; line-height: 1; letter-spacing: -.02em; text-decoration: none; }
+.logo svg { width: 1.85rem; flex: none; fill: var(--marigold); transform: rotate(-8deg); }
+.logo path { fill: var(--blue); }
+.logo span span { display: block; color: var(--marigold); }
+.logo:hover { text-decoration: underline; }
+.choose { margin: 2rem 0 1rem; font-size: 1.5rem; }
+.sections { display: grid; gap: 1rem; margin-bottom: 2.5rem; }
+.sections a { display: grid; align-content: start; gap: .35rem; padding: 1.5rem; color: var(--ink); border: 2px solid var(--blue); border-radius: 4px; text-decoration: none; }
+.sections a:hover { background: #eef3fc; }
+.sections strong { font-size: 1.35rem; color: var(--blue); text-decoration: underline; }
+
 @media (min-width: 46rem) {
+  .sections { grid-template-columns: 1fr 1fr; }
   .program { grid-template-columns: minmax(0, 1fr) 16rem; }
 }

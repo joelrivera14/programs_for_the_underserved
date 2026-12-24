@@ -1,4 +1,4 @@
-# STEM scholarship site for New York students
+# ¡Ponte las pilas! Scholarship site for New York students
 
 - In interactive chats, show changes and wait for approval before editing, committing or pushing.
 - The scheduled monthly check may open a pull request, but must never merge or push to main.
