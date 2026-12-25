@@ -1,11 +1,17 @@
 # To do
 
+- [ ] Recheck dates in early January (Hispanic Scholarship Fund, McDonald's HACER)
+- [ ] Find more social work programs for college students. The NASW Foundation
+      page would not load for Claude, so check it in a browser.
+- [ ] Check these official pages in a browser, since they would not load for
+      Claude: Psi Chi, LULAC (lnesc.org), American Chemical Society, ACEC New York,
+      ASHRAE, American Meteorological Society, SMART, NIH Undergraduate Scholarship
+- [ ] Add more New York-only programs
+- [ ] Check that the monthly task's instructions cover social sciences and the
+      one-category rule. More programs to check will use more Claude usage.
 - [ ] Test the monthly check once, comparing /usage before and after
 - [ ] Confirm the Claude GitHub App can access only this project
 - [ ] Protect the main branch on GitHub
-- [ ] Recheck dates in early January (Hispanic Scholarship Fund, McDonald's HACER)
-- [ ] Have a fluent speaker review the Spanish
-- [ ] Add more New York-only programs
 - [ ] Put the site online with GitHub Pages
 
 Delete items when they are done.

@@ -233,5 +233,564 @@
       "en": "You must teach math or science full-time in a New York school (grades 7 to 12) for five years. If you don't, the award becomes a loan with interest.",
       "es": "Debes enseñar matemáticas o ciencias a tiempo completo en una escuela de Nueva York (grados 7 a 12) durante cinco años. Si no lo haces, la beca se convierte en un préstamo con intereses."
     }
+  },
+  {
+    "id": "boren",
+    "topics": ["government", "economics", "society"],
+    "name": "Boren Scholarship",
+    "organization": "Boren Awards",
+    "url": "https://www.borenawards.org/",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-01-27",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$8,000 to $25,000, depending on length", "es": "$8,000 a $25,000, según la duración" },
+    "summary": {
+      "en": "Pays for college students to study a language abroad in regions important to U.S. interests.",
+      "es": "Paga estudios de idiomas en el extranjero, en regiones importantes para los intereses de EE. UU., para estudiantes universitarios."
+    },
+    "requirements": {
+      "en": ["At least 18 years old, with a high school diploma or GED", "Enrolled in an associate or bachelor's program in the U.S.; community college students can apply", "All majors can apply, but the 8 to 11 week awards are only for STEM majors", "U.S. citizen"],
+      "es": ["Tener al menos 18 años y un diploma de high school o GED", "Estar inscrito/a en un associate o bachelor's en EE. UU.; pueden solicitar estudiantes de community college", "Se aceptan todas las carreras, pero las becas de 8 a 11 semanas son solo para carreras STEM", "Ser ciudadano/a de EE. UU."]
+    },
+    "warning": {
+      "en": "You must work for the federal government for at least one year.",
+      "es": "Debes trabajar para el gobierno federal durante al menos un año."
+    }
+  },
+  {
+    "id": "truman",
+    "topics": ["government", "society"],
+    "name": "Truman Scholarship",
+    "organization": "Harry S. Truman Scholarship Foundation",
+    "url": "https://www.truman.gov/apply/applying/eligibility",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-02",
+    "deadlineNote": {
+      "en": "11:59 PM your time. Your college's own deadline may be much earlier.",
+      "es": "11:59 PM, tu hora local. La fecha límite de tu universidad puede ser mucho antes."
+    },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Up to $30,000 for graduate school", "es": "Hasta $30,000 para estudios de posgrado" },
+    "summary": {
+      "en": "For college students who plan to go to graduate school and work in public service.",
+      "es": "Para universitarios que planean hacer un posgrado y trabajar en el servicio público."
+    },
+    "requirements": {
+      "en": ["Next-to-last year of college, or final year if you graduate in three years or fewer", "Nominated by your college", "All majors can apply", "U.S. citizen, U.S. national from American Samoa, or expecting citizenship by the award date"],
+      "es": ["Estar en el penúltimo año de universidad, o en el último si te gradúas en tres años o menos", "Ser nominado/a por tu universidad", "Se aceptan todas las carreras", "Ser ciudadano/a de EE. UU., nacional de EE. UU. de Samoa Americana, o esperar la ciudadanía antes de la fecha de la beca"]
+    },
+    "warning": {
+      "en": "You must work in public service for three of the seven years after graduate school. If you don't, you may have to pay the money back.",
+      "es": "Debes trabajar en el servicio público tres de los siete años después del posgrado. Si no lo haces, es posible que tengas que devolver el dinero."
+    }
+  },
+  {
+    "id": "rangel-summer",
+    "topics": ["government", "society"],
+    "name": "Rangel Summer Enrichment Program",
+    "organization": "Charles B. Rangel International Affairs Program",
+    "url": "https://rangelprogram.org/summer-enrichment-program/overview-eligibility/",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-04",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Tuition, housing, travel and a $3,300 stipend", "es": "Matrícula, vivienda, viaje y un estipendio de $3,300" },
+    "summary": {
+      "en": "A summer program for students interested in diplomacy, international affairs and public service. It runs June 7 to July 17, 2027.",
+      "es": "Un programa de verano para estudiantes interesados en la diplomacia, los asuntos internacionales y el servicio público. Es del 7 de junio al 17 de julio de 2027."
+    },
+    "requirements": {
+      "en": ["Full-time college student, at least a sophomore; seniors must be enrolled full-time in spring 2027", "GPA of 3.2 or higher", "Two recommendation letters", "U.S. citizen"],
+      "es": ["Estudiante universitario/a a tiempo completo, de segundo año o más; los de último año deben estar inscritos a tiempo completo en la primavera de 2027", "GPA de 3.2 o más", "Dos cartas de recomendación", "Ser ciudadano/a de EE. UU."]
+    }
+  },
+  {
+    "id": "nys-excelsior",
+    "name": "Excelsior Scholarship",
+    "organization": "New York State Higher Education Services Corporation (HESC)",
+    "url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/excelsior-scholarship-program",
+    "anyMajor": true,
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": true,
+    "status": "confirmed",
+    "deadline": "2027-01-28",
+    "deadlineNote": { "en": "For the spring 2027 term only", "es": "Solo para el semestre de primavera de 2027" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "SUNY or CUNY tuition left after other aid", "es": "La matrícula de SUNY o CUNY que quede después de otras ayudas" },
+    "summary": {
+      "en": "Covers tuition at a SUNY or CUNY college, including community colleges.",
+      "es": "Cubre la matrícula en una universidad de SUNY o CUNY, incluidos los community colleges."
+    },
+    "requirements": {
+      "en": ["Household income of $125,000 or less", "Full-time, completing at least 30 credits a year", "Meet New York State residency rules", "Students who can't complete the FAFSA may qualify through the NYS DREAM Act"],
+      "es": ["Ingresos del hogar de $125,000 o menos", "Estudiar a tiempo completo y completar al menos 30 créditos al año", "Cumplir las reglas de residencia del estado de Nueva York", "Quienes no pueden completar la FAFSA podrían calificar mediante el DREAM Act de NYS"]
+    },
+    "warning": {
+      "en": "You must live in New York for as many years as you received the award. If you leave sooner, all or part of it becomes a no-interest loan.",
+      "es": "Debes vivir en Nueva York tantos años como hayas recibido la beca. Si te vas antes, toda o parte de ella se convierte en un préstamo sin intereses."
+    }
+  },
+  {
+    "id": "nys-tap",
+    "name": "Tuition Assistance Program (TAP)",
+    "organization": "New York State Higher Education Services Corporation (HESC)",
+    "url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap",
+    "anyMajor": true,
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": true,
+    "status": "confirmed",
+    "deadline": "2027-06-30",
+    "deadlineNote": {
+      "en": "For the 2026-27 school year. For 2027-28, the deadline is June 30, 2028.",
+      "es": "Para el año escolar 2026-27. Para 2027-28, la fecha límite es el 30 de junio de 2028."
+    },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$1,000 to $5,665 a year", "es": "$1,000 a $5,665 al año" },
+    "summary": {
+      "en": "A New York State grant that helps pay tuition at approved New York colleges. It is not a loan.",
+      "es": "Una ayuda del estado de Nueva York para pagar la matrícula en universidades aprobadas de Nueva York. No es un préstamo."
+    },
+    "requirements": {
+      "en": ["Family net taxable income of $125,000 or less for most dependent students; lower limits apply to some independent students", "U.S. citizen or eligible noncitizen who has lived in New York for 12 months", "Undocumented students must apply for NYS DREAM Act eligibility first"],
+      "es": ["Ingreso neto gravable familiar de $125,000 o menos para la mayoría de los estudiantes dependientes; hay límites más bajos para algunos independientes", "Ser ciudadano/a de EE. UU. o no ciudadano/a elegible y haber vivido en Nueva York 12 meses", "Los estudiantes indocumentados primero deben solicitar elegibilidad para el DREAM Act de NYS"]
+    }
+  },
+  {
+    "id": "thedream-us",
+    "name": "TheDream.US National Scholarship",
+    "organization": "TheDream.US",
+    "url": "https://www.thedream.us/scholarships/national-scholarship/",
+    "anyMajor": true,
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": true,
+    "status": "confirmed",
+    "deadline": "2027-02-28",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Up to $18,000 (associate) or $36,000 (bachelor's), plus up to $6,000 for books and supplies", "es": "Hasta $18,000 (associate) o $36,000 (bachelor's), más hasta $6,000 para libros y materiales" },
+    "summary": {
+      "en": "For immigrant students who can't get federal aid, including undocumented, DACA and TPS students.",
+      "es": "Para estudiantes inmigrantes que no pueden recibir ayuda federal, incluidos indocumentados y personas con DACA o TPS."
+    },
+    "requirements": {
+      "en": ["Came to the U.S. before age 16 and before November 1, 2021", "GPA of 2.5 or higher", "Plan to study full-time at one of its partner colleges", "Not eligible for federal student aid"],
+      "es": ["Haber llegado a EE. UU. antes de los 16 años y antes del 1 de noviembre de 2021", "GPA de 2.5 o más", "Planear estudiar a tiempo completo en una de sus universidades asociadas", "No ser elegible para ayuda federal estudiantil"]
+    }
+  },
+  {
+    "id": "gilman",
+    "name": "Gilman Scholarship",
+    "organization": "Benjamin A. Gilman International Scholarship Program",
+    "url": "https://www.gilmanscholarship.org/applicants/deadlines-and-timeline/",
+    "anyMajor": true,
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-25",
+    "deadlineNote": { "en": "11:59 PM Pacific time. Opens in mid-January.", "es": "11:59 PM, hora del Pacífico. Abre a mediados de enero." },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Up to $5,000", "es": "Hasta $5,000" },
+    "summary": {
+      "en": "Helps students with Pell Grants study or intern abroad. This round is for programs that start between May 1, 2027 and April 30, 2028.",
+      "es": "Ayuda a estudiantes con Beca Pell a estudiar o hacer pasantías en el extranjero. Esta ronda es para programas que empiezan entre el 1 de mayo de 2027 y el 30 de abril de 2028."
+    },
+    "requirements": {
+      "en": ["Undergraduate at a two-year or four-year college", "Receive a Pell Grant", "Complete a service project after your trip", "U.S. citizen or national"],
+      "es": ["Estudiante de pregrado en una universidad de dos o cuatro años", "Recibir una Beca Pell", "Completar un proyecto de servicio después del viaje", "Ser ciudadano/a o nacional de EE. UU."]
+    }
+  },
+  {
+    "id": "cooke-college",
+    "name": "Cooke College Scholarship",
+    "organization": "Jack Kent Cooke Foundation",
+    "url": "https://www.jkcf.org/our-scholarships/college-scholarship-program/",
+    "anyMajor": true,
+    "levels": ["hs"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "unconfirmed",
+    "lastCycle": { "open": "2026-08-19", "close": "2026-11-11" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Up to $55,000 a year", "es": "Hasta $55,000 al año" },
+    "summary": {
+      "en": "For high school seniors with excellent grades and financial need who plan to earn a bachelor's degree.",
+      "es": "Para estudiantes del último año de high school con excelentes calificaciones y necesidad económica que planean obtener una licenciatura (bachelor's)."
+    },
+    "requirements": {
+      "en": ["Unweighted GPA of 3.75 or higher", "Family income up to $95,000", "SAT, ACT, AP or IB scores", "All four years of high school in the U.S.", "U.S. citizenship is not required; the page doesn't mention DACA, so ask before applying"],
+      "es": ["GPA sin ponderar de 3.75 o más", "Ingresos familiares de hasta $95,000", "Resultados del SAT, ACT, AP o IB", "Haber cursado los cuatro años de high school en EE. UU.", "No se exige ciudadanía de EE. UU.; la página no menciona DACA, así que pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "cooke-transfer",
+    "name": "Cooke Undergraduate Transfer Scholarship",
+    "organization": "Jack Kent Cooke Foundation",
+    "url": "https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/",
+    "anyMajor": true,
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "unconfirmed",
+    "lastCycle": { "open": "2026-08-19", "close": "2026-12-09" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Up to $55,000 a year for two to three years", "es": "Hasta $55,000 al año durante dos o tres años" },
+    "summary": {
+      "en": "For community college students with strong grades who are transferring to a four-year college.",
+      "es": "Para estudiantes de community college con buenas calificaciones que se transfieren a una universidad de cuatro años."
+    },
+    "requirements": {
+      "en": ["GPA of 3.5 or higher", "Income up to $95,000", "U.S. citizenship is not required; the page doesn't mention DACA, so ask before applying"],
+      "es": ["GPA de 3.5 o más", "Ingresos de hasta $95,000", "No se exige ciudadanía de EE. UU.; la página no menciona DACA, así que pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "goldwater",
+    "topics": ["engineering", "math", "biology", "physical", "environment"],
+    "name": "Goldwater Scholarship",
+    "organization": "Barry Goldwater Scholarship Foundation",
+    "url": "https://goldwaterscholarship.gov/students/nomination/",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-01-29",
+    "deadlineNote": {
+      "en": "6 PM New York time, for colleges to send nominations. Your college's deadline is earlier.",
+      "es": "6 PM, hora de Nueva York, para que las universidades envíen nominaciones. La fecha límite de tu universidad es antes."
+    },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Up to $7,500 a year", "es": "Hasta $7,500 al año" },
+    "summary": {
+      "en": "For college sophomores and juniors in the natural sciences, math or engineering who want a research career.",
+      "es": "Para universitarios de segundo y tercer año de ciencias naturales, matemáticas o ingeniería que buscan una carrera en investigación."
+    },
+    "requirements": {
+      "en": ["Full-time sophomore or junior", "GPA of 3.0 or higher", "Nominated by your college; you can't apply on your own", "U.S. citizen, national or permanent resident"],
+      "es": ["Estudiante de segundo o tercer año a tiempo completo", "GPA de 3.0 o más", "Ser nominado/a por tu universidad; no puedes solicitar por tu cuenta", "Ser ciudadano/a, nacional o residente permanente de EE. UU."]
+    }
+  },
+  {
+    "id": "swe-collegiate",
+    "topics": ["computing", "engineering"],
+    "name": "SWE Scholarships for College Students",
+    "organization": "Society of Women Engineers (SWE)",
+    "url": "https://swe.org/apply-for-a-swe-scholarship/",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-01",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$1,000 to $20,000", "es": "$1,000 a $20,000" },
+    "summary": {
+      "en": "One application for many scholarships in engineering, engineering technology and computer science.",
+      "es": "Una sola solicitud para muchas becas de ingeniería, tecnología de ingeniería e informática."
+    },
+    "requirements": {
+      "en": ["Entering your sophomore, junior or senior year, or graduate school", "GPA of 3.0 or higher", "Undergraduates must be in an ABET-accredited program", "One recommendation letter", "SWE calls these scholarships for women; check the official page to see if you qualify", "International students can apply; the pages we checked don't mention DACA, so ask before applying"],
+      "es": ["Estar por empezar segundo, tercer o cuarto año, o un posgrado", "GPA de 3.0 o más", "Los estudiantes de pregrado deben estar en un programa acreditado por ABET", "Una carta de recomendación", "SWE las presenta como becas para mujeres; consulta la página oficial para saber si calificas", "Pueden solicitar estudiantes internacionales; las páginas que revisamos no mencionan DACA, así que pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "swe-first-year",
+    "topics": ["computing", "engineering"],
+    "name": "SWE Scholarships for First-Year Students",
+    "organization": "Society of Women Engineers (SWE)",
+    "url": "https://swe.org/apply-for-a-swe-scholarship/",
+    "levels": ["hs"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-03-31",
+    "deadlineNote": { "en": "Opens February 8", "es": "Abre el 8 de febrero" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$1,000 to $20,000", "es": "$1,000 a $20,000" },
+    "summary": {
+      "en": "For high school seniors who will start college in engineering, engineering technology or computer science.",
+      "es": "Para estudiantes del último año de high school que empezarán la universidad en ingeniería, tecnología de ingeniería o informática."
+    },
+    "requirements": {
+      "en": ["GPA of 3.5 or higher", "Plan to enroll in an ABET-accredited program", "One recommendation letter", "SWE calls these scholarships for women; check the official page to see if you qualify", "International students can apply; the pages we checked don't mention DACA, so ask before applying"],
+      "es": ["GPA de 3.5 o más", "Planear inscribirte en un programa acreditado por ABET", "Una carta de recomendación", "SWE las presenta como becas para mujeres; consulta la página oficial para saber si calificas", "Pueden solicitar estudiantes internacionales; las páginas que revisamos no mencionan DACA, así que pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "sme-foundation",
+    "topics": ["engineering"],
+    "name": "SME Education Foundation Scholarships",
+    "organization": "SME Education Foundation",
+    "url": "https://www.smeef.org/sme-education-foundation-scholarships/scholarship-opportunities/",
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-01",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$2,500 to $20,000", "es": "$2,500 a $20,000" },
+    "summary": {
+      "en": "For students in technical fields that support manufacturing.",
+      "es": "Para estudiantes de campos técnicos que apoyan la manufactura."
+    },
+    "requirements": {
+      "en": ["High school senior or current college student", "GPA of 2.0 or higher", "Working toward an associate or bachelor's degree in a technical field tied to manufacturing", "Citizen or permanent resident of the U.S. or Canada, or have a student visa"],
+      "es": ["Estar en el último año de high school o en la universidad", "GPA de 2.0 o más", "Estudiar un associate o bachelor's en un campo técnico relacionado con la manufactura", "Ser ciudadano/a o residente permanente de EE. UU. o Canadá, o tener visa de estudiante"]
+    }
+  },
+  {
+    "id": "davidson-fellows",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment"],
+    "name": "Davidson Fellows Scholarship",
+    "organization": "Davidson Institute",
+    "url": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/",
+    "levels": ["hs"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-17",
+    "deadlineNote": { "en": "11:59 PM Pacific time", "es": "11:59 PM, hora del Pacífico" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$25,000, $50,000 or $100,000", "es": "$25,000, $50,000 o $100,000" },
+    "summary": {
+      "en": "For students 18 or younger who have completed a major project in STEM, literature, music, philosophy or another area.",
+      "es": "Para estudiantes de 18 años o menos que hayan completado un proyecto importante en STEM, literatura, música, filosofía u otra área."
+    },
+    "requirements": {
+      "en": ["Age 18 or younger on the deadline", "Two nominators who are not family", "U.S. citizen or permanent resident"],
+      "es": ["Tener 18 años o menos en la fecha límite", "Dos personas que te nominen y que no sean familiares", "Ser ciudadano/a de EE. UU. o residente permanente"]
+    }
+  },
+  {
+    "id": "nahn-sylvia-mendez",
+    "topics": ["health"],
+    "name": "Sylvia Mendez Scholarship",
+    "organization": "National Association of Hispanic Nurses (NAHN)",
+    "url": "https://www.nahnnet.org/sylvia-mendez-scholarship",
+    "levels": ["college"],
+    "latinoFocused": true,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-03-17",
+    "deadlineNote": { "en": "Opens February 17", "es": "Abre el 17 de febrero" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$1,000 (one award)", "es": "$1,000 (una beca)" },
+    "summary": {
+      "en": "For undergraduate students studying to become licensed nurses.",
+      "es": "Para estudiantes de pregrado que se preparan para obtener su licencia de enfermería."
+    },
+    "requirements": {
+      "en": ["Enrolled in an accredited nursing program that leads to a first nursing license", "Active NAHN member", "Personal statement, transcript, resume and recommendation letter", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["Estar inscrito/a en un programa acreditado de enfermería que lleve a la primera licencia", "Ser miembro activo de NAHN", "Declaración personal, expediente académico, currículum y carta de recomendación", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "afcea-stem",
+    "topics": ["computing", "engineering", "math", "physical"],
+    "name": "AFCEA STEM Majors Scholarships",
+    "organization": "AFCEA Educational Foundation",
+    "url": "https://www.afcea.org/stem-majors-scholarships",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-05-01",
+    "deadlineNote": { "en": "Opens January 1", "es": "Abre el 1 de enero" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$2,500 or $5,000", "es": "$2,500 o $5,000" },
+    "summary": {
+      "en": "For college sophomores and juniors in computer science, cybersecurity, engineering, math, physics and similar majors.",
+      "es": "Para universitarios de segundo y tercer año de informática, ciberseguridad, ingeniería, matemáticas, física y carreras similares."
+    },
+    "requirements": {
+      "en": ["Full-time sophomore or junior at a four-year college", "GPA of 3.0 or higher", "U.S. citizen or permanent resident"],
+      "es": ["Estudiante de segundo o tercer año a tiempo completo en una universidad de cuatro años", "GPA de 3.0 o más", "Ser ciudadano/a de EE. UU. o residente permanente"]
+    }
+  },
+  {
+    "id": "maes",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment"],
+    "name": "MAES Scholarships",
+    "organization": "MAES: Latinos in Science and Engineering",
+    "url": "https://mymaes.org/programs/",
+    "levels": ["college"],
+    "latinoFocused": true,
+    "dacaOrUndocumented": false,
+    "status": "unconfirmed",
+    "lastCycle": { "open": "2026-02-13", "close": "2026-04-12" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "Not listed on the official page", "es": "No aparece en la página oficial" },
+    "summary": {
+      "en": "Several scholarships for STEM students who are MAES members.",
+      "es": "Varias becas para estudiantes de STEM que son miembros de MAES."
+    },
+    "requirements": {
+      "en": ["Registered MAES member (student membership is free to $10 a year)", "Chosen by grades, financial need, leadership and community service", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["Ser miembro registrado de MAES (la membresía estudiantil cuesta de $0 a $10 al año)", "Se elige según calificaciones, necesidad económica, liderazgo y servicio comunitario", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "national-stem-excellence",
+    "topics": ["computing", "engineering", "math", "biology", "physical", "environment"],
+    "name": "National STEM Excellence Scholarship",
+    "organization": "Scholarship America",
+    "url": "https://scholarshipamerica.org/?p=25712",
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "closed",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$10,000 (up to 100 awards)", "es": "$10,000 (hasta 100 becas)" },
+    "summary": {
+      "en": "For high school seniors and college students seeking a STEM degree.",
+      "es": "Para estudiantes del último año de high school y universitarios que buscan un título en STEM."
+    },
+    "requirements": {
+      "en": ["GPA of 3.5 or higher", "Show financial need", "Plan to enroll full-time at a four-year college", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["GPA de 3.5 o más", "Demostrar necesidad económica", "Planear inscribirte a tiempo completo en una universidad de cuatro años", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "brehm-psychology",
+    "topics": ["psychology"],
+    "name": "Sharon Stephens Brehm Undergraduate Psychology Scholarships",
+    "organization": "American Psychological Foundation",
+    "url": "https://ampsychfdn.org/funding/brehm-undergraduate-scholarships/",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-07-09",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$5,000 (seven awards)", "es": "$5,000 (siete becas)" },
+    "summary": {
+      "en": "For psychology majors with strong grades and financial need. It helps pay tuition, fees and required textbooks.",
+      "es": "Para estudiantes de psicología con buenas calificaciones y necesidad económica. Ayuda a pagar matrícula, cuotas y libros obligatorios."
+    },
+    "requirements": {
+      "en": ["Declared psychology major for fall 2027, and enrolled in spring 2028", "GPA of 3.5 or higher", "Show financial need", "Recommendation letter from a psychology professor", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["Tener psicología como carrera declarada en el otoño de 2027 y estar inscrito/a en la primavera de 2028", "GPA de 3.5 o más", "Demostrar necesidad económica", "Carta de recomendación de un profesor de psicología", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "voya-mental-health",
+    "topics": ["psychology", "socialwork"],
+    "name": "Voya Scholars for Mental Health",
+    "organization": "Voya, through Scholarship America",
+    "url": "https://scholarshipamerica.org/scholarship/voya-scholars-mh/",
+    "levels": ["hs", "college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "closed",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$10,000 (up to five awards)", "es": "$10,000 (hasta cinco becas)" },
+    "summary": {
+      "en": "For students of psychology, social work or psychiatric nursing at a State University of New York (SUNY) college.",
+      "es": "Para estudiantes de psicología, trabajo social o enfermería psiquiátrica en una universidad estatal de Nueva York (SUNY)."
+    },
+    "requirements": {
+      "en": ["GPA of 2.5 or higher", "Plan to enroll full-time at a SUNY college", "Show financial need", "Two short essays", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["GPA de 2.5 o más", "Planear inscribirte a tiempo completo en una universidad de SUNY", "Demostrar necesidad económica", "Dos ensayos cortos", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "ritchie-jennings",
+    "topics": ["society"],
+    "name": "Ritchie-Jennings Memorial Scholarship",
+    "organization": "ACFE Foundation (Association of Certified Fraud Examiners)",
+    "url": "https://www.acfe.com/about-the-acfe/acfe-foundation/scholarship",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-02-01",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$2,000 to $10,000", "es": "$2,000 a $10,000" },
+    "summary": {
+      "en": "For college students interested in fighting fraud, with a major or minor in criminal justice, accounting, business, finance or a similar field.",
+      "es": "Para universitarios interesados en combatir el fraude, con especialidad principal o secundaria en justicia penal, contabilidad, negocios, finanzas o un campo similar."
+    },
+    "requirements": {
+      "en": ["Enrolled at an accredited four-year college for 2027-28; community college students who are transferring can apply", "At least 9 credit hours per term for undergraduates", "Not graduating in 2027", "Two recommendation letters", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["Estar inscrito/a en una universidad acreditada de cuatro años en 2027-28; pueden solicitar estudiantes de community college que se transfieren", "Al menos 9 créditos por período para estudiantes de pregrado", "No graduarte en 2027", "Dos cartas de recomendación", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "wifle",
+    "topics": ["society"],
+    "name": "WIFLE Scholarship",
+    "organization": "Women in Federal Law Enforcement (WIFLE) Foundation",
+    "url": "https://wiflefoundation.org/scholarships",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "unconfirmed",
+    "lastCycle": { "close": "2026-05-01" },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "About $2,500", "es": "Unos $2,500" },
+    "summary": {
+      "en": "For college students in criminal justice or a related field, including social sciences and public administration.",
+      "es": "Para universitarios de justicia penal o un campo relacionado, incluidas las ciencias sociales y la administración pública."
+    },
+    "requirements": {
+      "en": ["At least one full year of college completed", "Full-time at a four-year college, or at a community college with plans to transfer", "GPA of 3.0 or higher", "Essay of at least 500 words and a sponsor letter", "U.S. citizen"],
+      "es": ["Haber completado al menos un año entero de universidad", "Estudiar a tiempo completo en una universidad de cuatro años, o en un community college con planes de transferirte", "GPA de 3.0 o más", "Un ensayo de al menos 500 palabras y una carta de apoyo", "Ser ciudadano/a de EE. UU."]
+    }
+  },
+  {
+    "id": "nys-sheriffs",
+    "topics": ["society"],
+    "name": "Sheriffs' Institute Criminal Justice Scholarship",
+    "organization": "New York State Sheriffs' Institute",
+    "url": "https://sheriffsinstitute.org/education/scholarships",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "closed",
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$500 (one student per college)", "es": "$500 (un estudiante por universidad)" },
+    "summary": {
+      "en": "For criminal justice students at New York community colleges and SUNY Canton. Students are chosen each fall.",
+      "es": "Para estudiantes de justicia penal en community colleges de Nueva York y SUNY Canton. Se eligen cada otoño."
+    },
+    "requirements": {
+      "en": ["Full-time in criminal justice, police science or a similar program", "Nominated by a criminal justice professor", "Not related to an employee of a New York sheriff's office", "The pages we checked don't state citizenship rules, so ask before applying"],
+      "es": ["Estudiar a tiempo completo justicia penal, ciencias policiales o un programa similar", "Ser nominado/a por un profesor de justicia penal", "No ser familiar de un empleado de una oficina del sheriff de Nueva York", "Las páginas que revisamos no indican reglas de ciudadanía; pregunta antes de solicitar"]
+    }
+  },
+  {
+    "id": "udall",
+    "topics": ["environment"],
+    "name": "Udall Undergraduate Scholarship",
+    "organization": "Udall Foundation",
+    "url": "https://www.udall.gov/OurPrograms/Scholarship/Scholarship",
+    "levels": ["college"],
+    "latinoFocused": false,
+    "dacaOrUndocumented": false,
+    "status": "confirmed",
+    "deadline": "2027-03-04",
+    "deadlineNote": {
+      "en": "11:59 PM Mountain time. Your college's deadline may be earlier.",
+      "es": "11:59 PM, hora de la montaña. La fecha límite de tu universidad puede ser antes."
+    },
+    "lastVerified": "2026-12-24",
+    "award": { "en": "$7,500 (up to 65 awards)", "es": "$7,500 (hasta 65 becas)" },
+    "summary": {
+      "en": "For college students interested in the environment, and for Native American and Alaska Native students interested in tribal policy or health care.",
+      "es": "Para universitarios interesados en el medio ambiente, y para estudiantes indígenas de EE. UU. y Alaska interesados en políticas tribales o salud."
+    },
+    "requirements": {
+      "en": ["College sophomore or junior, enrolled full-time in a bachelor's program in 2027-28", "All majors can apply", "Nominated by your college", "U.S. citizen, national or permanent resident"],
+      "es": ["Estar en segundo o tercer año de universidad e inscribirte a tiempo completo en un bachelor's en 2027-28", "Se aceptan todas las carreras", "Ser nominado/a por tu universidad", "Ser ciudadano/a, nacional o residente permanente de EE. UU."]
+    }
   }
 ]

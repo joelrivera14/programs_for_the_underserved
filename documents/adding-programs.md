@@ -11,11 +11,16 @@ Status:
 - closed: closed, with no dates known
 
 Fields:
-- topics: the subjects it covers, using the names in RELATED in app.js.
-  They also decide which page shows it (see SECTIONS in app.js)
-- anyMajor: true if it is open to every major (topics not needed, shown on every page)
+- topics: the subjects it covers, using the names in RELATED in app.js. They
+  decide which page shows it (see SECTIONS in app.js). Use topics from only one
+  page, the best fit, so nothing is listed twice.
+- anyMajor: true if it is open to every major. These show on every page, and
+  topics are not needed.
 - latinoFocused: true if it is for, or run by a group focused on, Latinos
 - dacaOrUndocumented: true only if the official rules support it
 - warning: any work commitment, or anything that can become a loan
 
 If official pages disagree on a deadline, show the earlier date and add a note.
+If the college must nominate the student, say so and note that the college's own
+deadline is earlier.
+Leave out graduate-only programs.
