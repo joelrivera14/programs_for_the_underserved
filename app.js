@@ -222,6 +222,7 @@ function renderProgram(program) {
 
   const link = el("a", "apply", t.official);
   link.href = program.url;
+  link.target = "_blank";
   link.setAttribute("aria-label", `${t.official}: ${program.name}`);
 
   const side = el("div", "",

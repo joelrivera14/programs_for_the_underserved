@@ -30,7 +30,8 @@ h1, h2, .sections strong { font-family: var(--heading); }
 .wrap { width: 100%; max-width: 90rem; padding-inline: 1.25rem; }
 :focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
 
-.site-header { background: var(--head-bg); color: var(--head-text); padding: .7rem 1.25rem; }
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--head-bg); color: var(--head-text); padding: .7rem 1.25rem; }
+html { scroll-padding-top: 6rem; }
 .layout { display: grid; gap: 0 3rem; }
 .page-title { padding-top: 1.5rem; }
 h1 { margin: 0; font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
@@ -67,7 +68,6 @@ footer { margin-top: 1rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid v
 .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
 .logo { color: inherit; font: 600 1.9rem/.95 "Sansita Swashed", var(--heading); text-decoration: none; }
 .logo span span { display: block; color: var(--head-mark); }
-.logo:hover { text-decoration: underline; }
 .icon { width: 3.75rem; height: 3.75rem; fill: none; stroke: var(--marigold); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .page-title .icon { display: none; stroke: var(--accent); }
 .sections { display: grid; gap: 1.25rem; margin-block: 1.75rem 2.5rem; }
