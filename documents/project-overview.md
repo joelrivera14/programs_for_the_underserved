@@ -19,10 +19,15 @@ How it works:
 - Text shown on the pages comes from TEXT in app.js, which replaces the text in
   the HTML. Change both.
 - The top bar is repeated in all five HTML files. Change it in each one.
-- Colors are at the top of styles.css: yellow for home, green for STEM, red for
-  social sciences, navy for law, purple for
-  health.
-- The logo is the name only. No battery or other picture.
+- Each category page lists its own programs first, then any-major ones. In each
+  group: nearest deadline first, then unconfirmed dates, then closed.
+- The Major list comes from SECTIONS and the "major_" names in app.js. Picking a
+  major shows only that major's programs.
+- "Go to official page" opens a new tab.
+- For colors and layout, see design.md.
+
+To add a category: copy a category page, then add its tile in index.html, its
+text and SECTIONS entry in app.js, and its colors in styles.css.
 
 Preview: open this folder in VS Code and click Go Live.
 If you see a list of folders, add /programs_for_the_underserved/ to the address.

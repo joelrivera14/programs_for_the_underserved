@@ -20,11 +20,11 @@
 }
 * { box-sizing: border-box; }
 /* Each page's colors: accent for links and buttons, header background, header text, logo highlight. */
-body { --accent: var(--green); --accent-light: var(--light-green); --head-bg: var(--green); --head-text: #fff; --head-mark: var(--marigold); }
-body[data-section="social"] { --accent: var(--red); --accent-light: var(--light-red); --head-bg: var(--red); }
-body[data-section="law"] { --accent: var(--navy); --accent-light: var(--light-navy); --head-bg: var(--navy); }
-body[data-section="health"] { --accent: var(--purple); --accent-light: var(--light-purple); --head-bg: var(--purple); }
-body[data-section="home"] { --head-bg: var(--marigold); --head-text: var(--ink); --head-mark: var(--blue); }
+body { --accent: var(--green); --accent-light: var(--light-green); --head-bg: var(--green); --head-fade: linear-gradient(to right, #075444, #0a6f66); --head-text: #fff; --head-mark: var(--marigold); }
+body[data-section="social"] { --accent: var(--red); --accent-light: var(--light-red); --head-bg: var(--red); --head-fade: linear-gradient(to right, #a02a1c, #bd3f1c); }
+body[data-section="law"] { --accent: var(--navy); --accent-light: var(--light-navy); --head-bg: var(--navy); --head-fade: linear-gradient(to right, #0f1f45, #1b3a7d); }
+body[data-section="health"] { --accent: var(--purple); --accent-light: var(--light-purple); --head-bg: var(--purple); --head-fade: linear-gradient(to right, #54246f, #8a2f7d); }
+body[data-section="home"] { --head-bg: var(--marigold); --head-fade: none; --head-text: var(--ink); --head-mark: var(--blue); }
 body {
   margin: 0;
   color: var(--ink);
@@ -35,7 +35,7 @@ h1, h2, .sections strong { font-family: var(--heading); }
 .wrap { width: 100%; max-width: 90rem; padding-inline: 1.25rem; }
 :focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
 
-.site-header { position: sticky; top: 0; z-index: 10; background: var(--head-bg); color: var(--head-text); padding: .7rem 1.25rem; }
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--head-bg) var(--head-fade); color: var(--head-text); padding: .7rem 1.25rem; }
 html { scroll-padding-top: 6rem; }
 .layout { display: grid; gap: 0 3rem; }
 .page-title { padding-top: 1.5rem; }
@@ -73,15 +73,12 @@ footer { margin-top: 1rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid v
 .icon { width: 3.75rem; height: 3.75rem; fill: none; stroke: var(--marigold); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .page-title .icon { display: none; stroke: var(--accent); }
 .sections { display: grid; gap: 1.25rem; margin-block: 1.75rem 2.5rem; }
-.sections a { display: grid; align-content: start; gap: .4rem; padding: 1.5rem; color: #fff; border-radius: 10px; text-decoration: none; transition: background-color .15s; }
-.to-stem { background: var(--green); }
-.to-social { background: var(--red); }
-.to-law { background: var(--navy); }
-.to-health { background: var(--purple); }
-.to-stem:hover { background: var(--light-green); }
-.to-social:hover { background: var(--light-red); }
-.to-law:hover { background: var(--light-navy); }
-.to-health:hover { background: var(--light-purple); }
+.sections a { display: grid; align-content: start; gap: .4rem; padding: 1.5rem; color: #fff; border-radius: 10px; text-decoration: none; transition: filter .15s; }
+.sections a:hover { filter: brightness(1.06); }
+.to-stem { background: linear-gradient(to top right, #075444, #0a6f66 55%, #12a08f); }
+.to-social { background: linear-gradient(to top right, #a02a1c, #bd3f1c 55%, #ee8a2b); }
+.to-law { background: linear-gradient(to top right, #0f1f45, #1b3a7d 55%, #3d7be0); }
+.to-health { background: linear-gradient(to top right, #54246f, #8a2f7d 55%, #dd4f8b); }
 .sections strong { font-size: 1.9rem; line-height: 1.1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .15em; }
 
 @media (min-width: 46rem) {

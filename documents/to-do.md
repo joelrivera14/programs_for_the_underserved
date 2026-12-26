@@ -1,5 +1,11 @@
 # To do
 
+- [ ] Make the page headers pop. See design.md for the ideas already turned down.
+- [ ] In January, recheck programs whose pages give a yearly deadline without
+      saying 2027: Brian Terry, IAI, AFTE, American Respiratory Care Foundation
+- [ ] Look over the Spanish for the law and health programs
+- [ ] Find more for the short lists: economics, social work, psychology,
+      math and science teaching, forensics
 - [ ] Recheck dates in early January (Hispanic Scholarship Fund, McDonald's HACER)
 - [ ] Find more social work programs for college students. The NASW Foundation
       page would not load for Claude, so check it in a browser.

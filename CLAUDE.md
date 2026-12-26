@@ -10,5 +10,6 @@
 Read only when needed:
 - Before adding or updating a program: documents/adding-programs.md
 - For background or previewing the site: documents/project-overview.md
+- Before changing the design: documents/design.md
 - For next steps: documents/to-do.md
 - For the scheduled task: documents/monthly-check.md
