@@ -3,7 +3,8 @@
 1. Confirm the amount, deadline and rules on the official page.
 2. Copy the format of an existing entry in programs.json.
 3. Write a one-line summary of what it is about, then the main requirements as
-   short bullets. Use only what the official pages say.
+   short bullets. Use only what the official pages say. Always include any work
+   commitment, or anything that can become a loan.
 4. Write all text in English and Spanish.
 5. Set lastVerified to the day you checked the official page.
 
@@ -14,13 +15,13 @@ Status:
 
 Fields:
 - topics: the subjects it covers, using the names in RELATED in app.js. They
-  decide which page shows it (see SECTIONS in app.js). Use topics from only one
+  decide which page shows it (see SECTIONS in app.js) and which choices in the
+  Major list find it. Use topics from only one
   page, the best fit, so nothing is listed twice.
 - anyMajor: true if it is open to every major. These show on every page, and
   topics are not needed.
 - latinoFocused: true if it is for, or run by a group focused on, Latinos
 - dacaOrUndocumented: true only if the official rules support it
-- warning: any work commitment, or anything that can become a loan
 
 If official pages disagree on a deadline, show the earlier date and add a note.
 If the college must nominate the student, say so and note that the college's own

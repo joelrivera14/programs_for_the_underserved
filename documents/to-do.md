@@ -8,10 +8,14 @@
       ASHRAE, American Meteorological Society, SMART, NIH Undergraduate Scholarship
 - [ ] Check these law pages in a browser, since they gave Claude no usable rules:
       NOBLE, ASIS Foundation, NFPA (paralegal), Sotomayor Judicial Internships
+- [ ] Check these health pages in a browser, since they would not load for Claude:
+      Nurse Corps, National Student Nurses' Association foundation (forevernursing.org),
+      Tylenol Future Care, March of Dimes, AHIMA, ASCP
+- [ ] Look for public health scholarships
 - [ ] Recheck AFIO (intelligence careers) after it opens February 1, 2027
 - [ ] Add more New York-only programs
-- [ ] Check that the monthly task's instructions cover social sciences, law and the
-      one-category rule. More programs to check will use more Claude usage.
+- [ ] Check that the monthly task's instructions cover social sciences, law, health and
+      the one-category rule. More programs to check will use more Claude usage.
 - [ ] Test the monthly check once, comparing /usage before and after
 - [ ] Confirm the Claude GitHub App can access only this project
 - [ ] Protect the main branch on GitHub

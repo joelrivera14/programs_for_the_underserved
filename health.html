@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Health scholarships for New York students</title>
+    <meta
+      name="description"
+      content="Health scholarships and programs for New York high school and college students. In English and Spanish."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-section="health">
+    <header class="site-header">
+      <div class="topbar">
+        <a class="logo" href="index.html" lang="es">
+          <span>¡Ponte <span>las pilas!</span></span>
+        </a>
+        <div class="lang" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="en" lang="en">English</button>
+          <button type="button" data-lang="es" lang="es">Español</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap layout">
+      <div class="page-title">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true">
+          <path
+            d="M24 42C10 32 4 25 4 17a10 10 0 0 1 20-3 10 10 0 0 1 20 3c0 8-6 15-20 25zM24 19v12M18 25h12"
+          />
+        </svg>
+        <h1 data-i18n="healthTitle">
+          Health scholarships for New York students
+        </h1>
+        <p class="intro" data-i18n="healthIntro">Find money and programs for students interested in nursing, medicine, dental and other health careers.</p>
+      </div>
+      <div>
+        <form id="filters" class="filters">
+          <div class="field grow">
+            <label for="search" data-i18n="searchLabel">Search</label>
+            <input id="search" type="search" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="level" data-i18n="levelLabel">I am in</label>
+            <select id="level">
+              <option value="" data-i18n="levelAny">
+                High school or college
+              </option>
+              <option value="hs" data-i18n="levelHs">
+                High school (senior)
+              </option>
+              <option value="college" data-i18n="levelCollege">College</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="major" data-i18n="majorLabel">Major</label>
+            <select id="major">
+              <option value="" data-i18n="majorAll">All programs</option>
+              <option value="any" data-i18n="anyMajor">Any major</option>
+            </select>
+          </div>
+        </form>
+
+        <p id="count" class="count" role="status"></p>
+        <div id="programs"></div>
+        <noscript
+          >This page needs JavaScript to show the programs. / Esta página
+          necesita JavaScript para mostrar los programas.</noscript
+        >
+      </div>
+    </main>
+
+    <footer class="wrap">
+      <p data-i18n="footer">Rules and dates can change.</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
