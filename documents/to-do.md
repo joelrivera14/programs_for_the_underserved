@@ -6,8 +6,11 @@
 - [ ] Check these official pages in a browser, since they would not load for
       Claude: Psi Chi, LULAC (lnesc.org), American Chemical Society, ACEC New York,
       ASHRAE, American Meteorological Society, SMART, NIH Undergraduate Scholarship
+- [ ] Check these law pages in a browser, since they gave Claude no usable rules:
+      NOBLE, ASIS Foundation, NFPA (paralegal), Sotomayor Judicial Internships
+- [ ] Recheck AFIO (intelligence careers) after it opens February 1, 2027
 - [ ] Add more New York-only programs
-- [ ] Check that the monthly task's instructions cover social sciences and the
+- [ ] Check that the monthly task's instructions cover social sciences, law and the
       one-category rule. More programs to check will use more Claude usage.
 - [ ] Test the monthly check once, comparing /usage before and after
 - [ ] Confirm the Claude GitHub App can access only this project

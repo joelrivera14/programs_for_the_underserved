@@ -2,8 +2,10 @@
 
 1. Confirm the amount, deadline and rules on the official page.
 2. Copy the format of an existing entry in programs.json.
-3. Write all text in English and Spanish.
-4. Set lastVerified to the day you checked the official page.
+3. Write a one-line summary of what it is about, then the main requirements as
+   short bullets. Use only what the official pages say.
+4. Write all text in English and Spanish.
+5. Set lastVerified to the day you checked the official page.
 
 Status:
 - confirmed: the official page gives an upcoming deadline

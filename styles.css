@@ -8,6 +8,8 @@
   --muted: #526078;
   --line: #d5dbe6;
   --blue: #173f8a;
+  --navy: #14274e;
+  --light-navy: #1a315f;
   --green: #0b6654;
   --light-green: #0d7d67;
   --red: #b5381f;
@@ -19,6 +21,7 @@
 /* Each page's colors: accent for links and buttons, header background, header text, logo highlight. */
 body { --accent: var(--green); --accent-light: var(--light-green); --head-bg: var(--green); --head-text: #fff; --head-mark: var(--marigold); }
 body[data-section="social"] { --accent: var(--red); --accent-light: var(--light-red); --head-bg: var(--red); }
+body[data-section="law"] { --accent: var(--navy); --accent-light: var(--light-navy); --head-bg: var(--navy); }
 body[data-section="home"] { --head-bg: var(--marigold); --head-text: var(--ink); --head-mark: var(--blue); }
 body {
   margin: 0;
@@ -74,14 +77,16 @@ footer { margin-top: 1rem; padding-block: 1.5rem 2.5rem; border-top: 1px solid v
 .sections a { display: grid; align-content: start; gap: .4rem; padding: 1.5rem; color: #fff; border-radius: 10px; text-decoration: none; transition: background-color .15s; }
 .to-stem { background: var(--green); }
 .to-social { background: var(--red); }
+.to-law { background: var(--navy); }
 .to-stem:hover { background: var(--light-green); }
 .to-social:hover { background: var(--light-red); }
+.to-law:hover { background: var(--light-navy); }
 .sections strong { font-size: 1.9rem; line-height: 1.1; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .15em; }
 
 @media (min-width: 46rem) {
   .sections { grid-template-columns: 1fr 1fr; }
-  [data-section="home"] .layout { grid-template-columns: 15rem minmax(0, 1fr); }
   .sections a { min-height: 17rem; align-content: end; }
+  [data-section="home"] .layout { grid-template-columns: 15rem minmax(0, 1fr); }
   .program { grid-template-columns: minmax(0, 1fr) 16rem; }
 }
 @media (min-width: 64rem) {

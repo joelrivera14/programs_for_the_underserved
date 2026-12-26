@@ -6,10 +6,14 @@ const TEXT = {
     stemCard: "Science, technology, engineering and math",
     socialCard: "Psychology, social work, political science, economics and more",
     socialTitle: "Social science scholarships for New York students",
-    socialIntro: "Find money for college in psychology, social work, political science, economics and other social sciences. Open to all, with a focus on Latino students in high school and college.",
+    socialIntro: "Find money for college in psychology, social work, political science, economics and other social sciences. Open to all high school and college students.",
     socialOnly: "Social sciences",
+    lawOnly: "Law",
+    lawCard: "Pre-law, criminal justice, forensics and law enforcement",
+    lawTitle: "Law and criminal justice scholarships for New York students",
+    lawIntro: "Find money and programs for students interested in law, criminal justice, forensics and law enforcement. Open to all high school and college students.",
     title: "STEM scholarships for New York students",
-    intro: "Find money for college in science, technology, engineering and math. Open to all, with a focus on Latino students in high school and college.",
+    intro: "Find money for college in science, technology, engineering and math. Open to all high school and college students.",
     searchLabel: "Search",
     levelLabel: "I am in",
     levelAny: "High school or college",
@@ -44,10 +48,14 @@ const TEXT = {
     stemCard: "Ciencias, tecnología, ingeniería y matemáticas",
     socialCard: "Psicología, trabajo social, ciencias políticas, economía y más",
     socialTitle: "Becas de ciencias sociales para estudiantes de Nueva York",
-    socialIntro: "Encuentra dinero para estudiar psicología, trabajo social, ciencias políticas, economía y otras ciencias sociales. Para todos, con enfoque en estudiantes latinos de high school y universidad.",
+    socialIntro: "Encuentra dinero para estudiar psicología, trabajo social, ciencias políticas, economía y otras ciencias sociales. Para todos los estudiantes de high school y universidad.",
     socialOnly: "Ciencias sociales",
+    lawOnly: "Derecho",
+    lawCard: "Derecho, justicia penal, ciencias forenses y fuerzas del orden",
+    lawTitle: "Becas de derecho y justicia penal para estudiantes de Nueva York",
+    lawIntro: "Encuentra dinero y programas para estudiantes interesados en derecho, justicia penal, ciencias forenses y fuerzas del orden. Para todos los estudiantes de high school y universidad.",
     title: "Becas STEM para estudiantes de Nueva York",
-    intro: "Encuentra dinero para estudiar ciencias, tecnología, ingeniería y matemáticas. Para todos, con enfoque en estudiantes latinos de high school y universidad.",
+    intro: "Encuentra dinero para estudiar ciencias, tecnología, ingeniería y matemáticas. Para todos los estudiantes de high school y universidad.",
     searchLabel: "Buscar",
     levelLabel: "Estoy en",
     levelAny: "High school o universidad",
@@ -83,7 +91,8 @@ const TEXT = {
 const SECTIONS = {
   home: { title: "homeTitle" },
   stem: { title: "title", label: "stemOnly", topics: ["computing", "engineering", "math", "biology", "physical", "environment", "health"] },
-  social: { title: "socialTitle", label: "socialOnly", topics: ["psychology", "socialwork", "government", "economics", "society"] }
+  social: { title: "socialTitle", label: "socialOnly", topics: ["psychology", "socialwork", "government", "economics", "society"] },
+  law: { title: "lawTitle", label: "lawOnly", topics: ["law"] }
 };
 const section = SECTIONS[document.body.dataset.section || "stem"];
 
@@ -137,8 +146,9 @@ const RELATED = {
   socialwork: ["social work", "trabajo social", "social worker", "human services", "servicios sociales", "social science", "social sciences", "ciencias sociales"],
   government: ["political science", "ciencias politicas", "politic", "government", "gobierno", "public policy", "politicas publicas", "public service", "servicio publico", "international relations", "relaciones internacionales", "social science", "social sciences", "ciencias sociales"],
   economics: ["economics", "economist", "economia", "social science", "social sciences", "ciencias sociales"],
-  society: ["sociolog", "anthropolog", "antropolog", "criminolog", "criminal justice", "justicia penal", "geograph", "geograf", "ethnic studies", "estudios etnicos", "latino studies", "estudios latinos", "social science", "social sciences", "ciencias sociales"],
-  other: ["business", "negocio", "account", "contabil", "marketing", "finance", "finanz", "art", "arts", "arte", "artes", "music", "design", "diseno", "law", "derecho", "history", "historia", "english", "journalis", "periodis", "communicat", "comunicac"]
+  society: ["sociolog", "anthropolog", "antropolog", "geograph", "geograf", "ethnic studies", "estudios etnicos", "latino studies", "estudios latinos", "social science", "social sciences", "ciencias sociales"],
+  law: ["law", "derecho", "legal", "lawyer", "attorney", "abogad", "pre-law", "prelaw", "criminolog", "criminal justice", "justicia penal", "police", "policia", "law enforcement", "fuerzas del orden", "forensic", "forens"],
+  other: ["business", "negocio", "account", "contabil", "marketing", "finance", "finanz", "art", "arts", "arte", "artes", "music", "design", "diseno", "history", "historia", "english", "journalis", "periodis", "communicat", "comunicac"]
 };
 const PHRASES = Object.values(RELATED).flat().filter(term => term.includes(" "));
 const FILLER = new Set(["a", "and", "the", "in", "for", "of", "to", "scholarship", "scholarships", "grant", "grants", "major", "majors", "student", "students", "y", "e", "de", "del", "la", "las", "el", "los", "en", "para", "beca", "becas", "carrera", "carreras", "estudiante", "estudiantes"]);

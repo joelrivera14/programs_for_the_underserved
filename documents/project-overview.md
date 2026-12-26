@@ -1,13 +1,14 @@
 # Project overview
 
 ¡Ponte las pilas! is a website listing scholarships and grants for New York
-high school and college students, in English and Spanish. It covers STEM and
-social sciences. Open to all, with a focus on Latino students.
+high school and college students, in English and Spanish. It covers STEM,
+social sciences and law. Open to all students.
 
 Files:
 - index.html: the home page, with a box for each category
 - stem.html: STEM programs
 - social-sciences.html: social science programs
+- law.html: law, criminal justice, forensics and law enforcement programs
 - styles.css: the design
 - fonts/: Sansita Swashed (logo), Sansita (headings) and Asap (text), with their licenses
 - app.js: page text in both languages, search, filters, hiding expired programs
@@ -16,9 +17,9 @@ Files:
 How it works:
 - Text shown on the pages comes from TEXT in app.js, which replaces the text in
   the HTML. Change both.
-- The top bar is repeated in all three HTML files. Change it in each one.
+- The top bar is repeated in all four HTML files. Change it in each one.
 - Colors are at the top of styles.css: yellow for home, green for STEM, red for
-  social sciences.
+  social sciences, navy for law.
 - The logo is the name only. No battery or other picture.
 
 Preview: open this folder in VS Code and click Go Live.
